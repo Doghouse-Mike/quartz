@@ -2,18 +2,6 @@
 
 // put your custom CSS here!
 
-// Amber Cathode (an Obsidian theme) ignores typography.body: it sets body text from
-// Obsidian's --font-text (redefining Quartz's --bodyFont from it) and the explorer,
-// search, dates and every <p> from --font-interface — and its plain `:root` rule for
-// --font-interface wins over the theme's own override slot. So set both variables
-// directly, more specifically than the theme does.
-// Keep the font name in step with typography.body in quartz.config.yaml, which is
-// what loads it from Google Fonts.
-html:root:root {
-  --font-text: "Geist Mono", var(--font-monospace-theme);
-  --font-interface: "Geist Mono", var(--font-monospace-theme);
-}
-
 // Embeds pasted from YouTube etc. carry a fixed width="560", which made pages wider
 // than a phone screen — mobile browsers then zoomed the whole page out (and the
 // photo lightbox with it). Keep them inside the column, at their own aspect ratio.
@@ -26,4 +14,30 @@ article iframe[src*="player.vimeo.com"] {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
+}
+
+// Quartz 5.3 + @quartz-themes/core 3.2 (2026-11-30): the converted Amber Cathode theme
+// brings Obsidian's reading-view styles. Unlayered rules beat the theme's layer.
+// - Obsidian's readable line width centred the note body (620px) inside the column,
+//   indenting it from the title, properties and date.
+//   The theme sets it with !important inside its layer, which beats any unlayered rule;
+//   an !important in quartz-base (the first layer declared) wins over later layers.
+@layer quartz-base {
+  article > .markdown-preview-view {
+    max-width: none !important;
+    margin-inline: 0 !important;
+  }
+}
+// - The theme forced heading anchors visible; keep Quartz's show-on-hover.
+:is(h1, h2, h3, h4, h5, h6)[id] > a[role="anchor"] {
+  opacity: 0;
+}
+:is(h1, h2, h3, h4, h5, h6)[id]:hover > a[role="anchor"] {
+  opacity: 1;
+}
+// - The theme draws its own external-link icon as a background image, next to
+//   Quartz's inline one — every external link had two arrows.
+.external-link {
+  background-image: none;
+  padding-inline-end: 0;
 }

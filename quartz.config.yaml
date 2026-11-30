@@ -48,6 +48,11 @@ configuration:
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
+  fonts:
+    useThemeFonts: false
+    # Fork: Amber Cathode's own text font is VT323; keep body + interface in Geist Mono
+    body: Geist Mono
+    interface: Geist Mono
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
@@ -111,10 +116,6 @@ plugins:
   - source: github:quartz-community/roam
     enabled: false
     order: 92
-  - source: github:quartz-community/fonts
-    enabled: true
-    options:
-      useThemeFonts: false
   - source: github:quartz-community/explicit-publish
     enabled: true
   - source: github:quartz-community/unlisted-pages
@@ -138,11 +139,6 @@ plugins:
       maxTabs: 9
   - source: github:quartz-community/alias-redirects
     enabled: false
-  - source: github:doghouse-mike/content-index
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: github:quartz-community/favicon
     enabled: true
   - source: github:quartz-community/og-image
