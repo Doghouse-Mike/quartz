@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Notes on The Minimalists.md
+permalink: /Notes on The Minimalists
 title: Notes on The Minimalists
 created: 2026-06-26T14:54:17
 modified: 2026-07-21T23:30:43
@@ -10,9 +10,10 @@ tags:
   - minimalism
 ---
 
+
 # Notes on The Minimalists
 
-_Less is Now_
+*Less is Now*
 
 Sitting down to watch it on the Netflix. Figured it'd be handy to keep a note of anything useful that pops up.
 
@@ -22,7 +23,7 @@ Been on the list since it came up on a recent [Episode of Focused](https://overc
 
 Kicks off pretty preachy "how might your life be better with less?"
 
-More about intentionality, lack of clutter, than getting rid of _everything_. How much of this stuff is adding to my life?
+More about intentionality, lack of clutter, than getting rid of *everything*. How much of this stuff is adding to my life?
 
 Corporations, focus on increase growth (or growth at all). Yay capitalism.
 

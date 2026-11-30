@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Linux Fundamentals.md
+permalink: /Linux Fundamentals
 title: Linux Fundamentals
 created: 2026-06-29T17:51:16
 modified: 2026-08-05T17:57:07
@@ -8,6 +8,7 @@ published: 2026-08-05T16:57:09.675Z
 tags:
   - Linux
 ---
+
 
 # Linux Fundamentals
 
@@ -88,9 +89,9 @@ EG: `git --help`
 8. not a command but ctrl+r is hella useful
 9. ncdu # what the fuck takes up my whole space
 
-Ok, hackthebox is a bit _too_ particular on its quizzes. "bin/bash" and "bash" were incorrect. "/bin/bash" was the right answer. Frustrate.
+Ok, hackthebox is a bit *too* particular on its quizzes. "bin/bash" and "bash" were incorrect. "/bin/bash" was the right answer. Frustrate.
 
-Mused that Linux is a bit like lockpicking. You get things in just the right order and magic happens. _Or_ you try what feel like the same thing over and over and eventually it works. I'm not sure what macOS/windows would be in this tortured analogy. I guess that's much like anything when learning though. Expertise goes up, jiggling things around til they work goes down, one supposes.
+Mused that Linux is a bit like lockpicking. You get things in just the right order and magic happens. *Or* you try what feel like the same thing over and over and eventually it works. I'm not sure what macOS/windows would be in this tortured analogy. I guess that's much like anything when learning though. Expertise goes up, jiggling things around til they work goes down, one supposes.
 
 dpkg vs apt.
 
@@ -106,13 +107,13 @@ Will fix things that dpkg "broke". Higher level.
 
 Fetches dependencies automagically.
 
-Wise to run `apt update` _before_ installing anything.
+Wise to run `apt update` *before* installing anything.
 
 That's answered that then. `update` refreshes the list of stuff my install "knows" exists, `upgrade` etc actually installs/updates software.
 
-`sudo apt remove [package]` to "delete" stuff. This _won't_ get rid of any user data.
+`sudo apt remove [package]` to "delete" stuff. This *won't* get rid of any user data.
 
-`sudo apt purge [package]` _will_ get rid of user data
+`sudo apt purge [package]` *will* get rid of user data
 
 Snap is another package manager. More like a store.
 

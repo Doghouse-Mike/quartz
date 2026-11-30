@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out green 20250509.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out green 20250509
 title: Starting out Green 20250509
 created: 2025-05-09T00:00:00
 modified: 2026-07-21T23:44:46
@@ -11,6 +11,7 @@ Tags:
   - StarWars
 ---
 
+
 # Starting out Green 20250509
 
 Game notes
@@ -19,7 +20,7 @@ Ship decided on was a YT 2100
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T234959540Z.png)
 
-!\[\[Pasted image 20250905211736.png]
+![[Pasted image 20250905211736.png]
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235001352Z.png)
 
@@ -43,7 +44,7 @@ Dekmar's on the box! Decent roll. Know it's a sith artefact, their bad news, thi
 
 Box is whispering promises of power to the organic. This is the artefact of Shadar Lok
 
-Rimer went for it, KD slapped it out of his hands, but too late. He got a touch, took some wounds, and _really_ wants it. KD taped it up back up in its box, then put it back in the armoury under lock n key.
+Rimer went for it, KD slapped it out of his hands, but too late. He got a touch, took some wounds, and *really* wants it. KD taped it up back up in its box, then put it back in the armoury under lock n key.
 
 Checked the ship out, bit of a history of being impounded but was sold off as a "police auction", stands clean now. No super suspect history.
 
@@ -67,13 +68,13 @@ Rimer, KD, Willie head off to the market
 
 Zarlo and Dekmar hit the library (nerds). Get some local history, and access to the "rare" books to look up more juicy stuff artefact adjacent
 
-Dxun is _not_ a place to visit, but does have ruins.
+Dxun is *not* a place to visit, but does have ruins.
 
 Architecture wise, there are tunnels under the base (or city?). Dekmar got the ADHD (mating rituals) but Zarlo found some handy books and maps, referencing ancient religions.
 
 More digging into older ruins etc around the bass that might be handy for getting in there.
 
-The base _is_ hooked into the city's sewer systems.
+The base *is* hooked into the city's sewer systems.
 
 ## Back to the Market
 

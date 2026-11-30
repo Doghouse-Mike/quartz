@@ -1,13 +1,14 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20262711.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20262711
 created: 2026-11-27T18:56:11
-modified: 2026-11-27T22:15:13
-published: 2026-11-27T22:15:15.565Z
+modified: 2026-11-27T22:15:25
+published: 2026-11-27T22:15:27.596Z
 tags:
   - StarWars
   - rpg
 ---
+
 
 # Crisis on Columex 20262711
 

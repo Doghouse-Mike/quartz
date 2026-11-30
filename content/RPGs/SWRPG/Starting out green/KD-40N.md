@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/KD-40N.md
+permalink: /RPGs/SWRPG/Starting out green/KD-40N
 title: KD-40N
 created: 2025-06-02T00:00:00
 modified: 2026-07-21T23:46:02
@@ -12,13 +12,14 @@ Tags:
   - characters
 ---
 
+
 # KD-40N
 
-[[RPGs/SWRPG/Starting out green/KD-40N|Character Sheet]] (Valid as of 2025-06-02)
+[[RPGs/SWRPG/Starting out green/KD-40N\|Character Sheet]] (Valid as of 2025-06-02)
 
 - [x] pick/get decision on toolkit vs toolhand ✅ 2026-03-11
 - [x] Write background ✅ 2026-03-11
-  - [x] Add background to actual character sheet in Oggdude's ✅ 2026-03-11
+	- [x] Add background to actual character sheet in Oggdude's ✅ 2026-03-11
 
 ## Sketch
 

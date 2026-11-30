@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Ship name ideas.md
+permalink: /RPGs/SWRPG/Ship name ideas
 title: Ship Name Ideas
 created: 2026-04-11T10:18:06
 modified: 2026-07-21T23:19:04
@@ -11,16 +11,17 @@ tags:
 Tags: rpg
 ---
 
+
 # Ship Name Ideas
 
 - Beggar's Lament
-  - stolen from Foundation, but harks back to that [Larry and His Flask song](https://www.youtube.com/watch?v=FgzUInVhd4s) too
+	- stolen from Foundation, but harks back to that [Larry and His Flask song](https://www.youtube.com/watch?v=FgzUInVhd4s) too
 - Rendezvous
-  - "Meet you back at the Rendezvous" after a heist gone awry gives us some cover?
+	- "Meet you back at the Rendezvous" after a heist gone awry gives us some cover?
 - Explosive Decompression
-  - Because it's not a problem for droids
+	- Because it's not a problem for droids
 - The Usual Way Out
-  - as in, "What's our plan?" "The usual way out"
+	 - as in, "What's our plan?" "The usual way out"
 - Redshirt Express
 - 404
 - Cortical Stack
@@ -34,5 +35,4 @@ Tags: rpg
 ## Related Notes
 
 - [[RPGs/SWRPG/Ship name ideas]]
-
 <!-- rhizome:end -->

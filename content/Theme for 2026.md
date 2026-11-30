@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Theme for 2026.md
+permalink: /Theme for 2026
 title: The Year of "Out"
 created: 2026-06-26T19:39:42
 modified: 2026-07-21T23:22:08
@@ -8,6 +8,7 @@ published: 2026-07-21T22:22:08.577Z
 tags:
   - theme
 ---
+
 
 # The Year of "Out"
 
@@ -32,19 +33,19 @@ It could be argued I've improved on the [[Theme#INTEGRITY/FOLLOW UP/FOLLOW THROU
 ### The Year of Out.
 
 - Get out more
-  \- Bikes
-  \- Gigs
-  \- "Experiences"
-  \- Seeing friends/family
+		- Bikes
+		- Gigs
+		- "Experiences"
+		- Seeing friends/family
 - Clear out
-  \- The house
-  \- My brain
-  \- Lists
-  \- Get a laugh "out" of Shiv, every day
+		- The house
+		- My brain
+		- Lists
+		- Get a laugh "out" of Shiv, every day
 
 So those are the two sub-themes I reckon.
 
-Just added "What have I done today that helps get _out_?" to my daily note template. Accidentally that's pretty good. It could pertain to actually doing something directly aligned to the theme of Out, but also to things that clear the way for doing that. Agreeing to/arranging something for a future "out" would count as a contribution.
+Just added "What have I done today that helps get *out*?" to my daily note template. Accidentally that's pretty good. It could pertain to actually doing something directly aligned to the theme of Out, but also to things that clear the way for doing that. Agreeing to/arranging something for a future "out" would count as a contribution.
 
 I also liked chatty g's idea that "If it required shoes, it counts."
 
@@ -67,7 +68,7 @@ OUT (Objects)
 - Remove 5 items from one drawer/other place
 - Identify one "why do I still own this?"
 - Make a donation bag
-  - Get rid of a donation bag
+	- Get rid of a donation bag
 - Photograph items to sell (even if you don't list them yet)
 
 > Every item I remove is one less decision Future Me has to make.
@@ -88,19 +89,19 @@ Once a month, answer these briefly (bullet points only):
 - "Will this come with me?"
 - "Shoes or sofa?"
 
-_**"If in doubt, out."**_
+***"If in doubt, out."***
 
 ### Further Notes
 
-Seems like a reasonable foundation. January may be rough, with the impending funeral, and money being tight (thanks, payday schedule). My concern is it will feel like most of January is just _waiting for the funeral_, then a particularly tough day or two, though hopefully those days will also bring a sense of relief and/or closure.
+Seems like a reasonable foundation. January may be rough, with the impending funeral, and money being tight (thanks, payday schedule). My concern is it will feel like most of January is just *waiting for the funeral*, then a particularly tough day or two, though hopefully those days will also bring a sense of relief and/or closure.
 
 # Daily Note Template
 
 Remember the ~~Cant~~ [[Theme for 2026]]
 
-_**"If in doubt, out."**_
+***"If in doubt, out."***
 
-What have I done today that helps get _out_?
+What have I done today that helps get *out*?
 
 For quick wins, see [[Theme for 2026#"Out" Menu]]
 
@@ -119,5 +120,4 @@ For quick wins, see [[Theme for 2026#"Out" Menu]]
 ## Related Notes
 
 - [[Chatty G q's on 2026 theme]]
-
 <!-- rhizome:end -->

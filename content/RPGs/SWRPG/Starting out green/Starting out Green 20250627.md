@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250627.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250627
 title: Starting out Green 20250627
 created: 2025-06-27T00:00:00
 modified: 2026-07-21T23:44:38
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 Following on from [[RPGs/SWRPG/Starting out green/Starting out Green 20250613]]
 
@@ -27,7 +28,7 @@ There was some top tier blagging out of the base, me and Zarlo fucking nailed it
 
 Rebs decided to stick together
 
-Shuttle coming to collect the artefact ~6 hours
+Shuttle coming to collect the artefact \~6 hours
 
 Base being assaulted tomorrow
 
@@ -49,7 +50,7 @@ McGuffin in hand, the new team fled the temple through the way they entered and,
 
 After reporting in to alliance command, warning was received of an impending riposte from the Imperials that established Whisper base.
 
-There was just enough time to grab some _brief_ rest, requisition some urgent supplies, get the Sith artifact off base, and prepare to defend the alliance's latest prize.
+There was just enough time to grab some *brief* rest, requisition some urgent supplies, get the Sith artifact off base, and prepare to defend the alliance's latest prize.
 
 Will the supplies arrive in time?
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Design/Angus.md
+permalink: /Design/Angus
 title: Angus
 created: 2025-07-03 23:23:04
 modified: 2026-07-12 00:53:11
@@ -10,6 +10,7 @@ tags:
   - angus
 filmstrip: true
 ---
+
 
 # Angus
 

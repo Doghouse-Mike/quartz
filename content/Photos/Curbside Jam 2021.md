@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Photos/Curbside Jam 2021.md
+permalink: /Photos/Curbside Jam 2021
 title: Curbside Jam 2021
 created: 2026-08-27T18:43:33
 modified: 2026-11-20T14:00:44
@@ -10,6 +10,7 @@ tags:
   - photos
 filmstrip: true
 ---
+
 
 # Curbside Jam 2021
 
@@ -113,5 +114,4 @@ filmstrip: true
 
 - [[Photos/Curbside Jam March 2023]]
 - [[Photos/Curbside Jam September 2024]]
-
 <!-- rhizome:end -->

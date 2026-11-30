@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Untitled Heist idea.md
+permalink: /RPGs/SWRPG/Starting out green/Untitled Heist idea
 title: Untitled Heist Idea
 created: 2026-02-10T21:37:32
 modified: 2026-07-21T23:43:36
@@ -12,9 +12,10 @@ Tags:
   - Ideas
 ---
 
+
 # Untitled Heist Idea
 
-If you'll excuse the hideous pun, this needs some _fleshing out_.
+If you'll excuse the hideous pun, this needs some *fleshing out*.
 
 ## Basic Premise
 
@@ -34,6 +35,6 @@ KD has been surreptitiously watching some shows, see [[RPGs/SWRPG/Starting out g
 
 KD's role will be as a prince. For extra in joke/4th wall points, he is the prince of Wombatia, a planet in the Da'nundar system. Southern end of the outer rim or something. Their atmosphere is heavy with Tibanna gas, hence the rebreather. This also means he has an excuse to carry a big ol canister of the stuff, which could be used to smuggle in extra equipment, and could explain why it's setting off weapon scans. Or it could just be a bomb. Wake up, Samurai.
 
-I'm thinking the rest of the crew makes their own way in, for those classic heist movie looks/nods across a space blackjack table. _Except_ no prince travels alone, so someone needs to be with him (as his Viceory) to handle all the ~~deception checks~~ little people, not worthy of direct interaction with the prince.
+I'm thinking the rest of the crew makes their own way in, for those classic heist movie looks/nods across a space blackjack table. *Except* no prince travels alone, so someone needs to be with him (as his Viceory) to handle all the ~~deception checks~~ little people, not worthy of direct interaction with the prince.
 
 Apart from whatever the actual mission is, we'll also be explaining to sympathetic ears how alas, KD's fortune has been buried inside a pyramid, and we're collecting investments to hire the mining equipment to regain access to it. 100x return on investment if you get in early. The great Pyramid Scheme, if you will.

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260325.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260325
 title: Crisis on Columex 20260325
 created: 2026-03-25T00:00:00
 modified: 2026-07-21T23:42:34
@@ -11,13 +11,14 @@ Tags:
   - StarWars
 ---
 
+
 # Crisis on Columex 20260325
 
 Back in the saddle!
 
 Recap from [[RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20251119]]
 
-Virus, blah blah, _always_ fatal. But appeared to be engineered.
+Virus, blah blah, *always* fatal. But appeared to be engineered.
 
 "Nero" and his crew were poaching the (limited) supplies n stuff that came through.
 
@@ -41,19 +42,19 @@ Doc directed us to the canteen for refreshments. Topped up on caff, prepped for 
 
 Three guys, one in a forklift (or sporklift), two assisting. Not in imperial uniforms, but were all rocking the same blasters (of imperial origin).
 
-\~~"Just taking my dog for a walk" said Ed.~~
+~~"Just taking my dog for a walk" said Ed.~~
 
 Told em we were out after medical supplies, they offered to show us their wares. Disclosed that anything that came in/out went through them.
 
 We decided to pass on through. They weren't having it though, had to pay the toll. Snowy tried telling them about our actual mission. They asked if we were from the hospital. So nooow we were off to see their boss instead. Turned out there was a bunch more of them in the warehouse behind, so it might have been good that we didn't start blasting. There was almost a fight over who got to say "I have a bad feeling about this".
 
-To the hotel! It would have once been lavish, but time had taken its toll. Too many fluids spilled and grime accumulated.
+To the hotel! It would have once been lavish, but time had taken its toll. Too many fluids spilled and grime accumulated.  
 
 There was a bar.
 
 Tools/weapons/supplies etc laying around. Snowy tripped over a crate, Nira stubbed a toe, got pointed and laughed at.
 
-Ed clocked some _clearly_ Imperial/military crates.
+Ed clocked some *clearly* Imperial/military crates.
 
 We were waiting.
 
@@ -69,7 +70,7 @@ Off we headed. Walking casual. Ducked into a nearby building to check we weren't
 
 Carried on our merry way towards the lab.
 
-Looked like we'd found ground zero! Was a warehouse. No people about, and nothing particularly outstanding, ~20 meters high. Kinda like an ikea from the outside, without the colour. Beige, with some windows higher up, otherwise kinda boring. Like those "definitely not an FBI van" jokes.
+Looked like we'd found ground zero! Was a warehouse. No people about, and nothing particularly outstanding, \~20 meters high. Kinda like an ikea from the outside, without the colour. Beige, with some windows higher up, otherwise kinda boring. Like those "definitely not an FBI van" jokes.
 
 Clocked the office/visitors entrance, and the loading bays. Nira spotted an entrance to the cellar tucked in a blind spot behind the building. It looked more high tech than the surroundings.
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Post-defense of Whisper base shopping.md
+permalink: /RPGs/SWRPG/Starting out green/Post-defense of Whisper base shopping
 title: Post-defense of Whisper Base Shopping
 created: 2025-08-15T00:00:00
 modified: 2026-07-21T23:45:19
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Post-defense of Whisper Base Shopping
 
@@ -21,7 +22,7 @@ Got 10k worth of "requisitions"
 
 Takes 2 HP
 
-**Base Modifiers:** Provides the character with an additional mechanical arm that can function as one of the character's normal limbs, although it does not provide the character with additional actions or maneuvers. The utility arm adds a [boost](https://star-wars-rpg-ffg.fandom.com/wiki/Narrative_Dice#Boost_\(Blue\) "Narrative Dice") die to [Mechanics](https://star-wars-rpg-ffg.fandom.com/wiki/Mechanics_\(Int\) "Mechanics (Int)") checks and may modify other checks at the GM's discretion.\
+**Base Modifiers:** Provides the character with an additional mechanical arm that can function as one of the character's normal limbs, although it does not provide the character with additional actions or maneuvers. The utility arm adds a [boost](https://star-wars-rpg-ffg.fandom.com/wiki/Narrative_Dice#Boost_\(Blue\) "Narrative Dice") die to [Mechanics](https://star-wars-rpg-ffg.fandom.com/wiki/Mechanics_\(Int\) "Mechanics (Int)") checks and may modify other checks at the GM's discretion.  
 **Modification Options:** 1 Add a a [boost](https://star-wars-rpg-ffg.fandom.com/wiki/Narrative_Dice#Boost_\(Blue\) "Narrative Dice") die to [Mechanics](https://star-wars-rpg-ffg.fandom.com/wiki/Mechanics_\(Int\) "Mechanics (Int)") checks Mod (got), 1 Spend 1 strain to gain an additional free maneuver per turn (character still may not perform more than two maneuvers) per turn Mod.
 
 (Mods could be interesting, look into them if I've got spare spends)

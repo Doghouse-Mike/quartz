@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260220.md
+permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260220
 title: Starting Out Green 20260220
 created: 2026-02-20T00:00:00
 modified: 2026-07-21T23:43:50
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting Out Green 20260220
 
@@ -23,7 +24,7 @@ Put in a call to command, let em know we're "free".
 
 Head over to the university in the morning. Willie's running casual clothes, Zarlo's disguised himself.
 
-Stop off at reception for directions, they're _surprisingly_ forthcoming. He's not got any classes on at the moment.
+Stop off at reception for directions, they're *surprisingly* forthcoming. He's not got any classes on at the moment.
 
 Give em Willie's name. Thanks Maggie.
 
@@ -39,7 +40,7 @@ KD take a moment to look the guy up on the local net/space linkedin, so at least
 
 Rimer's running up the stairs in the direction of the footsteps they heard earlier. Hears a door closing on the fourth floor, continues up the stairs.
 
-Zarlo's scanning the room for any useful docs, or anything that looks it was _meant_ to be hidden. Amongst the papers and general detritus he finds a wall safe hidden behind a picture. Closes the door, carefully goes for the safe.
+Zarlo's scanning the room for any useful docs, or anything that looks it was *meant* to be hidden. Amongst the papers and general detritus he finds a wall safe hidden behind a picture. Closes the door, carefully goes for the safe.
 
 Finds some decoders/translation docs related to Sith writings, puts everything back the way it was, but pockets the useful stuff.
 
@@ -69,7 +70,7 @@ Nalle was concerned the Empire was going to scoop him up.
 
 Rimer explains how we found the tablets as a "religious experience", and on to the writings of the tablets, explains the library, finding the business card. Plonks one of the tablets down, this guy is SOLD.
 
-He confirms it's from an ancient religion, mumbo jumbo about "ways of the force". The writings pertain to the darker religion, NOT the Jedi. But he's aware we shouldn't be talking about Them at all. Rimer's playing it off, Zarlo's trying to be reassuring, but might be worse at it than KD. We're definitely not ISB, if we _were_ we would've taken him already.
+He confirms it's from an ancient religion, mumbo jumbo about "ways of the force". The writings pertain to the darker religion, NOT the Jedi. But he's aware we shouldn't be talking about Them at all. Rimer's playing it off, Zarlo's trying to be reassuring, but might be worse at it than KD. We're definitely not ISB, if we *were* we would've taken him already.
 
 Nalle agrees to translate them, and might know a collector, but not in the city. Could have them done by the end of the day.
 
@@ -87,7 +88,7 @@ Willie and Zarlo are keeping an eye out. They have a little chat about the siste
 
 Zarlo wasn't expecting to find her like this. He's trying to come to terms with what he's done on his path, and mulling over what comes next. Hasn't been cause to look back for a while. There are some handshakes and reassurances.
 
-Willie delves into some of his past, Imperial Labour camps, some lost credits. He doesn't _think_ anyone's still looking for him. There was a lost shipment of credits, and the ship, which still had money owed on it. The Empire busted the operation he was part of. There could be people thinking that Willie ratted them out, even though he did time for it.
+Willie delves into some of his past, Imperial Labour camps, some lost credits. He doesn't *think* anyone's still looking for him. There was a lost shipment of credits, and the ship, which still had money owed on it. The Empire busted the operation he was part of. There could be people thinking that Willie ratted them out, even though he did time for it.
 
 He owed (owes?) money to some nasty people, was working for them to pay it off. Zarlo warns him to keep it close to his chest, Willie is already WELL aware of this. Obvs still a bit paranoid though, hence the constant face covering.
 
@@ -99,7 +100,7 @@ Personal-scale weapon, rather than a doomsday device. Translates as instructions
 
 Rimer has flashbacks to childhood tales of the Jedi. They were mythical, a bit like we'd see King Arthur and similar. Heroes of the clone wars. Chivalry, code of honour etc. Reminds him also of the [Tapani](https://starwars.fandom.com/wiki/Tapani_sector/Legends), and their [light foils](https://starwars.fandom.com/wiki/Lightfoil/Legends), honour duels etc.
 
-Nalle warns that the instructions include corrupting a crystal. This is _not_ a nice thing to do (death, blood, etc involved).
+Nalle warns that the instructions include corrupting a crystal. This is *not* a nice thing to do (death, blood, etc involved).
 
 Rimer knows that the light side zealots also used these weapons, and they didn't kill children. Ahem.
 
@@ -107,7 +108,7 @@ Rimer knows that the light side zealots also used these weapons, and they didn't
 
 The Tepani weapons might be more mechanical, rather than the more mystical/atuned weapons of the force-users.
 
-Niall doesn't want anyone to see the bits about atuning, but would like copies of the rest of it for his archives. They get copies without the atuning parts, and the location of the temple on Dxun (_not_ the one on Onderon), and we get the actual translations.
+Niall doesn't want anyone to see the bits about atuning, but would like copies of the rest of it for his archives. They get copies without the atuning parts, and the location of the temple on Dxun (*not* the one on Onderon), and we get the actual translations.
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235314275Z.jpg)
 
@@ -117,7 +118,7 @@ We swing by Peg's for more takeout (Gav wanted some bringing back). Peg lets sli
 
 We pick up some parts to build one of these weapons and head back to base.
 
-Gav's happy with his food, and has that tran&#x73;_&#x6D;ission_ for us.
+Gav's happy with his food, and has that trans*mission* for us.
 
 Before that though, a quick word with one of the Durasted villages around expanding the town/accepting refugees. They're open to it.
 
@@ -125,7 +126,7 @@ Before that though, a quick word with one of the Durasted villages around expand
 
 After Yavin 4, the Empire is clamping down on a Hyper route. They want us to hit a detention centre , liberate some rebels, surveil a city on [Trivar 2](https://starwars.fandom.com/wiki/Trivar_II). Glare Peak. We're to meet up with the local rebel cell, and go from there.
 
-Planet's snowy, no more jungle! Cold weather gear will be supplied, the delivery is en route, _we_ need to decide what else will be in there.
+Planet's snowy, no more jungle! Cold weather gear will be supplied, the delivery is en route, *we* need to decide what else will be in there.
 
 We'll take our ship, so will have access to that, and whatever we load up.
 

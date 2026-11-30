@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /DPD tracking script.md
+permalink: /DPD tracking script
 title: DPD Tracking Script
 created: 2026-07-11T21:55:13
 modified: 2026-07-29T21:31:09
@@ -11,15 +11,16 @@ tags:
   - code
 ---
 
+
 # DPD Tracking Script
 
 Chatty G made me a thing.
 
 Returns can go walkies, but also fraud is real. DPD give us a limited time from when the parcel "enters their network" (meaning it's dropped off/handed over).
 
-Our/DPD's API's miss things sometimes. I did have a workflow going to grab all the returns that are in flight (from a report), do some quick wizardry to show what hadn't moved for a while, then contact DPD to get them looked at. That _kinda_ worked, but the report had bunk data (those "1899-12-31" dates) and could show that, generally meaning it hadn't been sent, even if a parcel had, in fact, been sent. Meaning my old method missed some. But the report is the report, it is what we have, so I needed a better source, one with more accurate and up to date data. So here we are.
+Our/DPD's API's miss things sometimes. I did have a workflow going to grab all the returns that are in flight (from a report), do some quick wizardry to show what hadn't moved for a while, then contact DPD to get them looked at. That *kinda* worked, but the report had bunk data (those "1899-12-31" dates) and could show that, generally meaning it hadn't been sent, even if a parcel had, in fact, been sent. Meaning my old method missed some. But the report is the report, it is what we have, so I needed a better source, one with more accurate and up to date data. So here we are.
 
-Script masquerades as different browsers, switches up its window size, and only runs about 30 queries in a row before taking a little break, all in an attempt to not make parcelsapp.com freak out about getting abused. Which typing this out now, I _do_ kinda feel bad about.
+Script masquerades as different browsers, switches up its window size, and only runs about 30 queries in a row before taking a little break, all in an attempt to not make parcelsapp.com freak out about getting abused. Which typing this out now, I *do* kinda feel bad about.
 
 The actual DPD site has too many captchas though, and this way it's reusable for any courier, not only them.
 
@@ -201,21 +202,21 @@ run that on linux box after grabbing Tracker.py
 
 ## Or in Windows
 
-1. Open Command Prompt (`cmd`) and install the tools:
+1. Open Command Prompt (`cmd`) and install the tools:  
 
 ```cmd
 pip install pandas selenium undetected-chromedriver pyinstaller
 ```
 
-1. Navigate to where you saved the `track_dpd.py` script and run:
+1. Navigate to where you saved the `track_dpd.py` script and run:  
 
 ```cmd
 pyinstaller --onefile track_dpd.py
 ```
 
-1. Look inside the newly created `dist` folder. You will find **track\_dpd.exe**.
+1. Look inside the newly created `dist` folder. You will find **track_dpd.exe**.
 
-Skipped all that palaver and made the exe in _github itself_, what a time to be alive. <https://github.com/Doghouse-Mike/exe-maker/actions/runs/29374361748#artifacts>
+Skipped all that palaver and made the exe in *github itself*, what a time to be alive. <https://github.com/Doghouse-Mike/exe-maker/actions/runs/29374361748#artifacts>
 
-What I need to check now is if that lad actually works, _and_ if it's the latest version of the script (asks for a file, and where to save output etc)
+What I need to check now is if that lad actually works, *and* if it's the latest version of the script (asks for a file, and where to save output etc)
 [[DPD scripting to exe]]

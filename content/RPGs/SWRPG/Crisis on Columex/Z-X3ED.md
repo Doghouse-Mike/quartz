@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Z-X3ED.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Z-X3ED
 title: Z-X3ED
 created: 2023-07-13T00:00:00
 modified: 2026-09-04T18:50:57
@@ -11,6 +11,7 @@ Tags:
   - StarWars
   - characters
 ---
+
 
 # Z-X3ED
 
@@ -169,15 +170,11 @@ Multi-Directional Optics: +1 Coordination Rapid Reactions 1 +1 Agility
 
 Indistinguishable 1
 
-```
-The character's appearance is so common that people have a hard time identifying distinguishing traits. Opposing characters upgrade the difficulty of any checks made to identify them once per rank of Indistinguishable.
-```
+	The character's appearance is so common that people have a hard time identifying distinguishing traits. Opposing characters upgrade the difficulty of any checks made to identify them once per rank of Indistinguishable.
 
 Reinforced: +1 Brawn +1 Resilience Durable 1
 
-```
-Durable - The character may reduce a Critical Injury result they suffer by 10 per rank of Durable, to a minimum of one.
-```
+	Durable - The character may reduce a Critical Injury result they suffer by 10 per rank of Durable, to a minimum of one.
 
 Enduring (+1 Soak)
 
@@ -186,16 +183,16 @@ Enduring (+1 Soak)
 #### Scoundrel:
 
 - Convincing Demeanor
-  Remove 1 setback die per rank from deception or skullduggery checks
+	Remove 1 setback die per rank from deception or skullduggery checks
 
 - Quick Draw
-  Draw/holster a weapon/accessible item as an incidental (once per round)
+	Draw/holster a weapon/accessible item as an incidental (once per round)
 
 - Rapid Reaction (2 ranks all in)
-  Suffer a number of strain to add an equal number of \* to initiative checks. Strain suffered cannot exceed ranks in RR
+	Suffer a number of strain to add an equal number of * to initiative checks. Strain suffered cannot exceed ranks in RR
 
 - Quick Strike
-  The character adds a boost dice per rank of Quick Strike to combat checks made against any target that has not yet acted in the encounter.
+	The character adds a boost dice per rank of Quick Strike to combat checks made against any target that has not yet acted in the encounter.
 
 #### Potential Unlocks:
 
@@ -215,7 +212,7 @@ Unmatched Devastation (signature ability) Seems like it'd be handy eventually to
 
 Hired gun - Enforcer is a bit more "brawly", but gets a lot of bonuses to intimidation/coercion checks
 
-Last One Standing (signature ability) seems rad too. Pass 3\[] resilience check and eliminate ALL minions in the encounter
+Last One Standing (signature ability) seems rad too. Pass 3[] resilience check and eliminate ALL minions in the encounter
 
 ### Backstory Characters:
 
@@ -250,39 +247,39 @@ Frenchie would be a twilek. Jim's a Gank. Olu's a Wookiee, Buttons a Toydarian (
 ### Questions to Answer:
 
 - What type of clothing does your character typically wear?
-  - Kinda heavy-duty ish. Some sort of space version of leathers/flightsuit hybrid, odd plates/reinforcement tacked on for added protection. And a cape. For style.
+	- Kinda heavy-duty ish. Some sort of space version of leathers/flightsuit hybrid, odd plates/reinforcement tacked on for added protection. And a cape. For style.
 - Does your character have any distinguishing marks? If so, what are they?
-  - Droid? Pretty dinged up when "naked". What looks like an exit wound on right side of head.
+	- Droid? Pretty dinged up when "naked". What looks like an exit wound on right side of head.
 - What is your favorite/least favorite food?
-  - No opinion. Rum
+	- No opinion. Rum
 - Are you married, dating, etc? How serious is it?
-  - Droid? Also nope
+	- Droid? Also nope
 - Who is your best friend?
-  - Was probably Captain, but after that, Wejun, where he is.
+	- Was probably Captain, but after that, Wejun, where he is.
 - Do you have any enemies? Who are they?
-  - Former crew I spose
+	- Former crew I spose
 - Have you ever encountered storm troopers?
-  - Didn't really run into them often in the outer rim, and when we did we'd either be trying not to attract their attention OR paying them off to leave us alone
+	- Didn't really run into them often in the outer rim, and when we did we'd either be trying not to attract their attention OR paying them off to leave us alone
 - Has any member of your family been taken prisoner?
-  - Not that I remember
-- Where were you, and what were you doing when the Emperor came to power? (~19 years ago)
-  - Ed would have trouble remembering, but he would've been in full "experimental battle droid" mode shortly after.
+	- Not that I remember
+- Where were you, and what were you doing when the Emperor came to power? (\~19 years ago)
+	- Ed would have trouble remembering, but he would've been in full "experimental battle droid" mode shortly after.
 - If a super villain threatened your family, would you kill him/her?
-  - _probably_
+	- *probably*
 - If you could only save one, a bus full of people being dangled off a bridge or your girlfriend being dangled off the same bridge, who would you save, and why?
-  - Probably whoever he valued more, so whatever the equivalent of "girlfriend" was. Organic life is meh, future oppressors if not currently.
+	- Probably whoever he valued more, so whatever the equivalent of "girlfriend" was. Organic life is meh, future oppressors if not currently.
 - How far would you go to protect your wealth?
-  - Pretty far. Conflicted between chasing glory and using funds for the robot liberation cause.
+	- Pretty far. Conflicted between chasing glory and using funds for the robot liberation cause.
 - Personality traits
-  - Wisecracker, but loyal
+	- Wisecracker, but loyal
 - Ideals
-  - Droid rights. And loot.
+	- Droid rights. And loot.
 - Bond
-  - Captain?
+	- Captain?
 - Flaw
-  - Layers of overlapping programming, gets a bit multiple personality/random
+	- Layers of overlapping programming, gets a bit multiple personality/random
 - What to do they want?
-  - Glory (personal) and rights for droids
+	- Glory (personal) and rights for droids
 
 Cooked up some decent enhancement/shopping ideas in ![[ Shopping List#Potentially Better for Ed:]]
 
@@ -318,7 +315,7 @@ At some point I already bought a [Smuggler's Trenchcoat](https://star-wars-rpg-f
 
 ## Later/spendy Cybernetics
 
-Get a [Repulsor Fist](https://star-wars-rpg-ffg.fandom.com/wiki/Repulsor_Fist) grafted on as a third arm. Techpriest stylee. Start saving then, that's got a list price of 4750 Cr. Would need to confer with GM whether we'd first need to get a [Cybernetic arm](https://star-wars-rpg-ffg.fandom.com/wiki/Cybernetic_Arms_\(Mod_V_and_Mod_VI\)) to graft it onto (feels like it) for 10,000 Cr (but a bonus point into _either_ Brawn or Agility). Could potentially wrangle a deal to combine the two for less than the separate purchase prices. Cheaper option is a "[Replacement" Limb](https://star-wars-rpg-ffg.fandom.com/wiki/Prosthetic_Replacement) for 2000 Cr, but no bonus from that.
+Get a [Repulsor Fist](https://star-wars-rpg-ffg.fandom.com/wiki/Repulsor_Fist) grafted on as a third arm. Techpriest stylee. Start saving then, that's got a list price of 4750 Cr. Would need to confer with GM whether we'd first need to get a [Cybernetic arm](https://star-wars-rpg-ffg.fandom.com/wiki/Cybernetic_Arms_(Mod_V_and_Mod_VI)) to graft it onto (feels like it) for 10,000 Cr (but a bonus point into *either* Brawn or Agility). Could potentially wrangle a deal to combine the two for less than the separate purchase prices. Cheaper option is a "[Replacement" Limb](https://star-wars-rpg-ffg.fandom.com/wiki/Prosthetic_Replacement) for 2000 Cr, but no bonus from that.
 
 [Neuromachine Interface](https://star-wars-rpg-ffg.fandom.com/wiki/Neuromachine_Interface) For "I AM the ship" vibes. Allows using Coordination instead of Piloting. Alternatively, [CAAF-2 System Cybernetic Avionics Interface](https://star-wars-rpg-ffg.fandom.com/wiki/CAAF-2_System_Cybernetic_Avionics_Interface) seeing as I have piloting already. Machine interface would be preferable if rerolling at some point.
 
@@ -326,7 +323,7 @@ Get a [Repulsor Fist](https://star-wars-rpg-ffg.fandom.com/wiki/Repulsor_Fist) g
 
 ## Updated after [[Crisis on Columex 20260814]]
 
-Skipping over whatever progression has been made previously, with 30XP stowed away, and that rank in dedication dangling _right there_, a decision needs to be made.
+Skipping over whatever progression has been made previously, with 30XP stowed away, and that rank in dedication dangling *right there*, a decision needs to be made.
 
 Ed is currently:
 
@@ -391,7 +388,7 @@ Then the Pirate tree has another rank in Dedication eventually, to bolster up wh
 - 5 XP - Coercion 1
 - 5 XP - Know the Ropes (entirely to get moving, hit that second row of 10XP talents and move across)
 
-> note to self, a second rank in quick draw _does not_ mean that one can draw/holster two weapons as an incidental each round. For that, I may want [Gunslinger](https://star-wars-rpg-ffg.fandom.com/wiki/Gunslinger) (which may also be my "Ed needs to get better at combat" path)
+> note to self, a second rank in quick draw *does not* mean that one can draw/holster two weapons as an incidental each round. For that, I may want [Gunslinger](https://star-wars-rpg-ffg.fandom.com/wiki/Gunslinger) (which may also be my "Ed needs to get better at combat" path)
 
 Current setup as of August '26 (ignore the ridiculous pile of guns he's somehow carrying):
 

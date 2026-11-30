@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260814.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260814
 created: 2026-08-14T18:45:14
 modified: 2026-10-21T11:56:52
 published: 2026-10-21T10:56:54.159Z
@@ -8,6 +8,7 @@ tags:
   - rpg
   - StarWars
 ---
+
 
 # Crisis on Columex 20260814
 
@@ -17,7 +18,7 @@ Many guns, a cobbled together set of armour from the pieces without holes in.
 
 Illara wanted to get rid of everything, destroy all the research.
 
-This was what we needed to decide: did we keep samples of the virus, for Jax/profit, or destroy everything? Ed wasn't particularly fussed either way, or at least not in the "preservation of life" part, but it was decided that we'd get rid of what we could for the benefit of society. Meatbags _are_ useful.
+This was what we needed to decide: did we keep samples of the virus, for Jax/profit, or destroy everything? Ed wasn't particularly fussed either way, or at least not in the "preservation of life" part, but it was decided that we'd get rid of what we could for the benefit of society. Meatbags *are* useful.
 
 All the bodies, computers, and evidence got dumped in the little corner room the zombies came out of. Snowy euthanized the "source", and we nuked the whole room with a thermal detonator.
 
@@ -61,7 +62,7 @@ Ed charged the corridor, firing wildly, he scored a direct hit on one of the tur
 
 The remaining turret whiffed its firing arc, inadvertently flushing the deathtrooper out of cover.
 
-Nira took the advantage, quickly pocketed the blaster pistol and brought out the big gun. Popped him right in the chest again, that armour wasn't looking so healthy now. Neither was the trooper inside of it!
+ Nira took the advantage, quickly pocketed the blaster pistol and brought out the big gun. Popped him right in the chest again, that armour wasn't looking so healthy now. Neither was the trooper inside of it!
 
 Mouth followed Nira's lead, pulling out his rifle, and drawing down on the trooper. He shot the rifle out of the enemy's hand, but didn't do them any actual damage.
 
@@ -100,12 +101,12 @@ Ed cracked the safe, breaking it real good in the process, but it was open, and 
 and a special treat in the form of a Scarab brooch.
 
 > Scarab Brooch: This brooch is expertly carved in
-> the form of a scarab and would fetch a high price on
-> the black market. Careful examination will disclose a
-> tiny mechanism that unfolds the scarab's wings
-> revealing a precious jewel beneath. The jewel's origin is
-> a mystery, but it hums faintly with the Force whenever
-> a Force-sensitive being touches it.
+the form of a scarab and would fetch a high price on
+the black market. Careful examination will disclose a
+tiny mechanism that unfolds the scarab's wings
+revealing a precious jewel beneath. The jewel's origin is
+a mystery, but it hums faintly with the Force whenever
+a Force-sensitive being touches it.
 
 "Shiny" Ed thought, klepped it, and surreptitiously pinned it on to his jacket.
 
@@ -115,13 +116,13 @@ We then slagged everything in the room, taking the extra backup with us.
 
 Heading out of the base, the doctors made a run for the door, Mouth shouted at them desperately to wait, but it was too late. The dastardly death troopers had rigged the exit to blow. Mouth dived in like a foolish hero, shielding the civilians with his body and taking the hit, the blast knocked the rest of the group off their feet, but left them otherwise unharmed.
 
-Mouth was _down_, his armour was smoking and cracked. Snowy ran to his side and started administering first aid.
+Mouth was *down*, his armour was smoking and cracked. Snowy ran to his side and started administering first aid.
 
 Ed secured the door, checking for any more surprises, all the while thinking "I get his guns if he doesn't get up."
 
 Snowy determined that he was a bit crispy (critically injured) and would need long-term treatment ASAP. Some stims and bandages would keep him ticking for now though.
 
-Snowy removed his helmet, and Illara recognised him as a clone trooper from back in the day. They didn't actually recognise _him_, just what he was. "How long have you been running around with a clone trooper?" she asked, and **fade to black**.
+Snowy removed his helmet, and Illara recognised him as a clone trooper from back in the day. They didn't actually recognise *him*, just what he was. "How long have you been running around with a clone trooper?" she asked, and **fade to black**.
 
 15XP each
 

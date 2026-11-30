@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250711.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250711
 title: Starting out Green 20250711
 created: 2025-07-11T00:00:00
 modified: 2026-07-21T23:44:34
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting out Green 20250711
 

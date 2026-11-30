@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/MCAM.md
+permalink: /RPGs/SWRPG/MCAM
 title: Memory Cores And Motivators
 created: 2026-01-16T16:08:59
 modified: 2026-07-21T23:46:30
@@ -12,6 +12,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Memory Cores And Motivators
 

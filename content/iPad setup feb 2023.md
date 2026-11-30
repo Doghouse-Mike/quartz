@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /iPad setup feb 2023.md
+permalink: /iPad setup feb 2023
 title: iPad Setup Feb 2023
 created: 2026-04-11T10:17:31
 modified: 2026-07-21T23:34:20
@@ -8,6 +8,7 @@ published: 2026-07-21T22:34:22.459Z
 tags:
   - ipad
 ---
+
 
 # iPad Setup Feb 2023
 
@@ -37,7 +38,7 @@ A few memory sticks with USB A on one end and C on the other.
 
 Monitor and the ipad are both on VESA arms, the ipad attached to what's meant to be a laptop tray by the power of MAGNETS. My original version of this setup had a little more desk space, so the ipad was next to the monitor rather than underneath. Not gonna link to the arms here, kinda regret not spending a bit extra for the gas spring powered versions so I could in theory leave the ipad mounted but just pull it down/closer for drawing etc.
 
-The monitor (very slowly) charges the ipad, like throughout a day of use it'll be _maybe_ 10% better off than when I started, but it also has the USB hub plugged into it. This in turn is connected to a camera charger/lead for importing photos, dongle for the mouse, numpad, audio interface, a couple more USB cables for charging the keyboard/controller/trackpad/other household gadgets and memory sticks or whatever else feels like getting plugged in.
+The monitor (very slowly) charges the ipad, like throughout a day of use it'll be *maybe* 10% better off than when I started, but it also has the USB hub plugged into it. This in turn is connected to a camera charger/lead for importing photos, dongle for the mouse, numpad, audio interface, a couple more USB cables for charging the keyboard/controller/trackpad/other household gadgets and memory sticks or whatever else feels like getting plugged in.
 
 The monitor's also got a mac/PC plugged into it via HDMI and Displayport, and the keyboard easily switches between em via Bluetooth with a key combo as needed.
 

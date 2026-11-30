@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260123.md
+permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260123
 title: Starting Out Green 20260123
 created: 2026-01-23T00:00:00
 modified: 2026-07-21T23:44:00
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting Out Green 20260123
 
@@ -21,9 +22,9 @@ We have coined the phrase "right up the wombat's alley". A meaning has yet to be
 
 We got 10XP last session. I spent 5 each on a rank in [Grit](https://star-wars-rpg-ffg.fandom.com/wiki/Grit_talent) (boring, but extra strain threshold will be handy) and [Intimidating](https://star-wars-rpg-ffg.fandom.com/wiki/Intimidating_talent).
 
-> When attempting a [Coercion](https://star-wars-rpg-ffg.fandom.com/wiki/Coercion_\(Will\) "Coercion (Will)") check, the character may suffer a number of strain to downgrade the difficulty of the check a number of times equal to the strain suffered. This number cannot exceed \[their] ranks in Intimidating. When the character is the target of a [Coercion](https://star-wars-rpg-ffg.fandom.com/wiki/Coercion_\(Will\) "Coercion (Will)") check, the character may suffer a number of strain to upgrade the difficulty of the check a number of times equal to the strain suffered. This number cannot exceed \[their] ranks in Intimidating.
+> When attempting a [Coercion](https://star-wars-rpg-ffg.fandom.com/wiki/Coercion_\(Will\) "Coercion (Will)") check, the character may suffer a number of strain to downgrade the difficulty of the check a number of times equal to the strain suffered. This number cannot exceed [their] ranks in Intimidating. When the character is the target of a [Coercion](https://star-wars-rpg-ffg.fandom.com/wiki/Coercion_\(Will\) "Coercion (Will)") check, the character may suffer a number of strain to upgrade the difficulty of the check a number of times equal to the strain suffered. This number cannot exceed [their] ranks in Intimidating.
 
-[[RPGs/SWRPG/Starting out green/KD Progression Options|Could lead to KD being more useful in social situations]]
+[[RPGs/SWRPG/Starting out green/KD Progression Options\|Could lead to KD being more useful in social situations]]
 
 Willie fires a rock over towards the entrance to the temple, triggers another stalactite popping up. So the steps are definitely trapped. We're looking for another way in, through some cracks in the wall maybe.
 
@@ -43,7 +44,7 @@ We try unveiling the existing artefact (Shadra Nid, the Dark Sister), but that b
 
 Decide to leave a glow rod where we started. Will drop em on any junctions/points of interest as we progress.
 
-Rimer's jonesin for a touch on the artefact. KD _will_ slap him. He manages to resist it so far, but is feeling the (2) strain.
+Rimer's jonesin for a touch on the artefact. KD *will* slap him. He manages to resist it so far, but is feeling the (2) strain.
 
 As we round a corner, the darkness lightens a bit, can see into a central chamber.
 
@@ -55,7 +56,7 @@ Massive, black apparition begins to appear. The floor becomes covered in a tar p
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235331840Z.jpg)
 
-The rancor is wounded, but stuck and in distress. Pit covers the entire chamber floor. It _feels_ like we're outdoors.
+The rancor is wounded, but stuck and in distress. Pit covers the entire chamber floor. It *feels* like we're outdoors.
 
 Rancor clocks us but is obviously scared.
 
@@ -87,7 +88,7 @@ Rimer's theory is that it's a soul trap. Rancor hid after a fight with the Zakke
 
 Fusion cutter doesn't make a dent in the clamps.
 
-[Throw a blanket over it. ](https://youtu.be/rnZdiR7YbN4?si=ZpiL8p_xSlV-dvo1\&t=57)
+[Throw a blanket over it. ](https://youtu.be/rnZdiR7YbN4?si=ZpiL8p_xSlV-dvo1&t=57)
 
 Rimer wants to try touching the artefact we already have, seeing what effect that has. Still gets darker again, but the kid is spotlighted/still visible.
 
@@ -107,7 +108,7 @@ Straining, but so much focus, shudders the box, everything's shaking, but settle
 
 Peter can't see the box either.
 
-He _can_ see trees though.
+He *can* see trees though.
 
 As the kid backs up, scared, the clamps twitch.
 
@@ -119,7 +120,7 @@ This is the light sister. Rimer thinks the dark is securing it, so being nasty g
 
 Stepping away from the altar again, the rancor reappears. The plan at the moment is to kill it.
 
-Rimer goes for his blaster, but we confiscated them before he grabbed the box. He's _mad_ about it
+Rimer goes for his blaster, but we confiscated them before he grabbed the box. He's *mad* about it
 
 Willie starts blasting.
 
@@ -147,7 +148,7 @@ Unwrapping it, the darkness comes back. Pop the lid and everything brightens up.
 
 Rimer's getting all of the emotions flashing through him. Willie too but lesser.
 
-[Throw a blanket over it? ](https://youtu.be/rnZdiR7YbN4?si=ZpiL8p_xSlV-dvo1\&t=57)
+[Throw a blanket over it? ](https://youtu.be/rnZdiR7YbN4?si=ZpiL8p_xSlV-dvo1&t=57)
 
 Rimer wants to combine the boxes here.
 
@@ -193,7 +194,7 @@ One zakkeg is following Willie around as he zooms. Zarlo bring the ship in, not 
 
 Return to Whisper Base!
 
-_**No one died.**_
+***No one died.***
 
 Gav's pleased to see us but is confused by the box of bits we brought back, agrees it's probably for the best though.
 
@@ -213,6 +214,6 @@ If it is about creating a weapon, the bois aren't super keen on selling them int
 
 Plans afoot to either delve into what Zarlo's up to, and/or dig more into the Sith research.
 
-So far all we really know is the Sith _sound_ like a bad time, but we'd want to decrypt the plates 100% before getting rid of them, and base a decision on that.
+So far all we really know is the Sith *sound* like a bad time, but we'd want to decrypt the plates 100% before getting rid of them, and base a decision on that.
 
 Our efforts today have earned us 20XP and 10 duty each

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Chatty G q's on 2026 theme.md
+permalink: /Chatty G q's on 2026 theme
 title: Chatty G Q's on 2026 Theme
 created: 2026-01-01T23:17:16
 modified: 2026-07-21T23:37:35
@@ -8,6 +8,7 @@ published: 2026-07-21T22:37:35.861Z
 tags:
   - theme
 ---
+
 
 # Chatty G Q's on 2026 Theme
 
@@ -43,7 +44,7 @@ For "Going Out"
 Ask yourself:
 
 - Does "out" mean any leaving the house, or intentional outings?
-- Does it include:
+- Does it include:  
 - A walk round the block?
 - Going to a café alone?
 - Visiting friends?
@@ -69,7 +70,7 @@ What version of "out" would still feel valid on a low-energy week?
 
 frequency
 
-instead of goals
+ instead of goals
 
 Themes work best when you track occurrence, not outcomes.
 
@@ -178,5 +179,4 @@ If you want, next time we can:
 ## Related Notes
 
 - [[Theme for 2026]]
-
 <!-- rhizome:end -->

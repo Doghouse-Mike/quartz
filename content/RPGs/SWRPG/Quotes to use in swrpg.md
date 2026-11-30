@@ -1,31 +1,33 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Quotes to use in swrpg.md
+permalink: /RPGs/SWRPG/Quotes to use in swrpg
 title: Quotes to Use in Swrpg
 created: 2026-06-21T10:03:31
-modified: 2026-07-21T23:46:53
-published: 2026-07-21T22:46:55.254Z
+modified: 2026-11-29T20:23:54
+published: 2026-11-29T20:23:54.593Z
 tags:
   - rpg
   - quotes
 Tags:
 ---
 
+
 # Quotes to Use in Swrpg
 
 - Any noun can be made a lot funnier by placing the word "prescription" in front of it.
+- If you don't do what I say, the giant shitstorm that rains turds later will leave a trail of clouds in the sky spelling out your name.
 - You are mortal, you will take what you can, and then fail
 - The stars are better off without us
 - I am incapable of emotion but you are making me feel chafed
 - You underestimate my ability to break things
 - No one is more pious than the guilty
 - This is going to be very tedious if you remain this dim
-  - Right, the tedious version then
+	- Right, the tedious version then
 - Dead people don't need their things
 - The cosmos cares not
 - Don't stick your dick in it, this situation is fucked enough
 - The space between life and death, that's where we are the most alive.
-- "_Please 'talk up' if your comprehension white-shifts. I will use simple-happy language words to help you understand._"
+- "*Please 'talk up' if your comprehension white-shifts. I will use simple-happy language words to help you understand.*"
 - The acoustics in your head must be amazing
 - One of us is wrong. I think it's you. I hope it's me.
 - I'm a nightmare wrapped in the apocalypse
@@ -54,7 +56,7 @@ Tags:
 - Young humans can be impulsive. The trick is keeping them around long enough to become old humans
 - Shall we just fling ourselves at each other and see whose parts give out first?
 - Caution is fear dressed as intelligence
-- I _live_ for faint praise
+- I *live* for faint praise
 - Got a can of kick arse with your name on it right here. You wanna come collect it, or should I bring it to ya?
 - Luck's never free
 - a pox upon your house, upon your family, everyone you ever knew, and everyone you'll ever meet
@@ -70,7 +72,7 @@ Tags:
 - my days of not taking you seriously are definitely coming to a middle
 - everybody dies alone
 - Next time you try and stab me in the back you better do it to my face
-- a government is a body of _people_, usually notably ungoverned
+- a government is a body of *people*, usually notably ungoverned
 - one of you's gonna fall and die and I ain't gonna clean it up
 - I am angry, and I'm armed
 - now I'm learning about carrying
@@ -107,7 +109,7 @@ Tags:
 - Didn't your mother have any children that lived?
 - Is this your first day?
 - it's not the speed that kills you. Suddenly coming to a stop, that's what gets you.
-- _when busted/caught out_ - You have passed my test
+- *when busted/caught out* - You have passed my test
 - Is your idiot brain getting fucked by stupid?
 - Have you tried removing the head or destroying the brain?
 - You remind me of school on a Sunday. (no class)
@@ -119,7 +121,7 @@ Tags:
 - I don't have a stomach, so I can't throw up, but if I did, I would
 - what is it with you beings and sitting?s
 - of course, I, myself am an expensive piece of equipment
-- I don't necessarily _want_ to kill you. I mean, unless I have to. Unless absolutely necessary
+- I don't necessarily *want* to kill you. I mean, unless I have to. Unless absolutely necessary
 - all your feelings and exchanges of words and fluids
 - what do you mean "we", mammal?
 - stay calm, it'll be ok, you have my word
@@ -127,8 +129,8 @@ Tags:
 - that activates my hilarity unit
 - you murderous flesh piles
 - quit ya squawking, fleshwad
-- _"(Depressed) Everyone I've ever known is dead, and their bones are dust. (Cheery) I am very lonely."_
-- _"(Depressed) It's not murder if it's robots!"_
+- *"(Depressed) Everyone I've ever known is dead, and their bones are dust. (Cheery) I am very lonely."*
+- *"(Depressed) It's not murder if it's robots!"*
 - All alone. Ugh. Humans
 - Shooting things is fun! Commence fixing more problems with bullets!
 - Already I am experiencing many new wonders! I spent the past REDACTED years staring at my own crumbling body! Now I am appreciating alien architecture!

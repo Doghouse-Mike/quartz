@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/KD's Battle scar.md
+permalink: /RPGs/SWRPG/Starting out green/KD's Battle scar
 title: KD's Battle Scar
 created: 2026-02-10T21:19:26
 modified: 2026-07-21T23:45:53
@@ -11,6 +11,7 @@ Tags:
   - StarWars
   - characters
 ---
+
 
 # KD's Battle Scar
 

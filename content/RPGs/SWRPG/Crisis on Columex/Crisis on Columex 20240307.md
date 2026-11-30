@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20240307.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20240307
 title: SWRPG Session 8
 created: 2024-03-07T00:00:00
 modified: 2026-07-21T23:42:57
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # SWRPG Session 8
 

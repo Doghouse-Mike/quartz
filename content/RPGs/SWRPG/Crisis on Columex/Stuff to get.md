@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Stuff to get.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Stuff to get
 title: Stuff to Get
 created: 2026-06-26T19:37:27
 modified: 2026-07-21T23:41:00
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Stuff to Get
 
@@ -95,7 +96,7 @@ Arms/legs? +1 Brawn OR +1 Agility per limb. Might be hard sell though, my arms a
 
 Brain implant +1 int as with arms
 
-[suggests](https://reddit.com/r/swrpg/comments/6j3736/cybernetics_on_droids/) droids _do_ qualify for the limbs/brain bonus. Look at it as upgrades vs strict replacement as it would be on an organic being
+[suggests](https://reddit.com/r/swrpg/comments/6j3736/cybernetics_on_droids/) droids *do* qualify for the limbs/brain bonus. Look at it as upgrades vs strict replacement as it would be on an organic being
 
 "Custom built" limbs are in the special modifications book. Grant boost?
 

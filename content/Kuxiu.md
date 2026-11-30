@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Kuxiu.md
+permalink: /Kuxiu
 title: Kuxiu M30 Ipad Charger
 created: 2025-08-14T10:17:44
 modified: 2026-07-21T23:34:14
@@ -9,11 +9,12 @@ tags:
   - ipad
 ---
 
+
 # Kuxiu M30 Ipad Charger
 
 Stumbled upon [this](https://kuxiu.co/products/kuxiu-m30-charger-for-ipad)
 
-![](https://kuxiu.co/cdn/shop/files/KUXIUM30_1.png?v=1754296838\&width=1200)
+![](https://kuxiu.co/cdn/shop/files/KUXIUM30_1.png?v=1754296838&width=1200)
 
 It's basically just a little magnetic doohickey that'll attach to the iPad's Smart Connector "dots" and provide power. IA "bring your own cable" version would be even better.
 
@@ -23,4 +24,4 @@ My monitor, for example, doesn't provide enough juice to keep the iPad charged w
 
 Dear Santa………..
 
-- I have no affilitiation with the company (but send me free stuff if you want)
+ - I have no affilitiation with the company (but send me free stuff if you want)

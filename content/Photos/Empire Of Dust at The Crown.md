@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Photos/Empire Of Dust at The Crown.md
+permalink: /Photos/Empire Of Dust at The Crown
 title: Empire Of Dust at The Crown
 created: 2026-03-10 21:36:54
 modified: 2026-07-12 00:49:36
@@ -10,6 +10,7 @@ tags:
   - photos
 filmstrip: true
 ---
+
 
 # Empire Of Dust at The Crown
 

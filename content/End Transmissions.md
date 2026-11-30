@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /End Transmissions.md
+permalink: /End Transmissions
 title: End Transmissions
 created: 2026-06-06T12:09:01
 modified: 2026-07-21T23:36:04
@@ -10,20 +10,21 @@ tags:
 categories:
 ---
 
+
 # End Transmissions
 
 After [[Pachelbel's Snapcase]], [[Snapcase]]'s End Transmission has been getting a lot of rotation again. And my brain has been whirring.
 
 I think I recall at the time (2002ish)
 
-rumours to the affect of it being their last album. And it sure felt that way. Bit of a radical departure from their prior works, much more "arty" (it was a concept album, whatever that means). Though it wasn't _technically_ their last album, Bright Flashes came out a couple of years later, that was remixes, covers, and other unreleased stuff from the End Transmission recording times. Definitely not a "proper" album. I think. So far this has been written without doing any research, just initial _feels_. Or dredged up feels I suppose. Ironically, this album is old enough to drink.
+ rumours to the affect of it being their last album. And it sure felt that way. Bit of a radical departure from their prior works, much more "arty" (it was a concept album, whatever that means). Though it wasn't *technically* their last album, Bright Flashes came out a couple of years later, that was remixes, covers, and other unreleased stuff from the End Transmission recording times. Definitely not a "proper" album. I think. So far this has been written without doing any research, just initial *feels*. Or dredged up feels I suppose. Ironically, this album is old enough to drink.
 
 BUT, the "main" point was that it has me thinking about "last" albums by bands, that took them in a (little/yellow/different) new direction. Off the top of my head, the other main contenders are:
 
 - [[The Shape of Punk to Come]] by [[Refused]]
 - [[Relationship of Command]] by [[At the Drive-in]]
 
-Shape of Punk to Come was phenomenal, but 100% "End Game". [The band broke up while touring it](https://en.wikipedia.org/wiki/Refused_Are_Fucking_Dead) and were _**relieved**_ to do so. Some of em went on to become The International Noise Conspiracy. Much like End Transmission, it was a pretty decent departure from the more traditional "Hardcore" they'd been playing so far.
+Shape of Punk to Come was phenomenal, but 100% "End Game". [The band broke up while touring it](https://en.wikipedia.org/wiki/Refused_Are_Fucking_Dead) and were ***relieved*** to do so. Some of em went on to become The International Noise Conspiracy. Much like End Transmission, it was a pretty decent departure from the more traditional "Hardcore" they'd been playing so far.
 
 Relationship of Command, similarly, was also "End Game". I'm not even certain the band survived until the album's release. No, they must have, for there was this momentous performance on not-quite-primetime national TV:
 
@@ -33,9 +34,9 @@ Relationship of Command, similarly, was also "End Game". I'm not even certain th
 
 Didn't last long after that though. ATDI went two ways, and became [[The Mars Volta]] and [[Sparta]].
 
-Their earlier stuff had been a bit more trad. Lyrics that made actual sense, verse chorus verse chorus repeat. VAYA was a _bit_ weird, but there's a clear line from Relationship of Command to De-Loused in the Comatorium.
+Their earlier stuff had been a bit more trad. Lyrics that made actual sense, verse chorus verse chorus repeat. VAYA was a *bit* weird, but there's a clear line from Relationship of Command to De-Loused in the Comatorium.
 
-Games _changed_ after these releases.
+Games *changed* after these releases.
 
 Other random thoughts to wrangle in:
 

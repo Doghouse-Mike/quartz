@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /without people you're nothing.md
+permalink: /without people you're nothing
 title: Without People You're Nothing
 created: 2013-12-24 01:20:43
 modified: 2026-07-12 00:49:36
@@ -9,6 +9,7 @@ tags:
   - music
   - kids
 ---
+
 
 # Without People You're Nothing
 
@@ -21,5 +22,4 @@ I know it's not one of [his](http://en.m.wikipedia.org/wiki/Joe_Strummer) but th
 ## Related Notes
 
 - [[2013-12-24 012043]]
-
 <!-- rhizome:end -->

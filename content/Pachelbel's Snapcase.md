@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Pachelbel's Snapcase.md
+permalink: /Pachelbel's Snapcase
 title: Pachelbel's Snapcase
 created: 2026-06-03T12:11:24
 modified: 2026-07-21T23:29:29
@@ -9,6 +9,7 @@ tags:
   - music
   - musictheory
 ---
+
 
 # Pachelbel's Snapcase
 

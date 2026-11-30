@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /My Role at Secret Sales.md
+permalink: /My Role at Secret Sales
 title: My Role at Secret Sales
 created: 2026-03-12T17:25:10
 modified: 2026-07-21T23:31:07
@@ -9,6 +9,7 @@ tags:
   - SecretSales
   - dayjob
 ---
+
 
 # My Role at Secret Sales
 
@@ -41,5 +42,4 @@ One of my proudest ongoing contributions is maintaining and improving our intern
 ## Related Notes
 
 - [[Drafts/CV tweaks for Insycle job]]
-
 <!-- rhizome:end -->

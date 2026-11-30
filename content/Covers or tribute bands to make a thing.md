@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Covers or tribute bands to make a thing.md
+permalink: /Covers or tribute bands to make a thing
 title: Covers Or Tribute Bands to Make a Thing
 created: 2026-04-24T23:32:21
 modified: 2026-07-21T23:13:20
@@ -9,6 +9,7 @@ tags:
   - music
   - Ideas
 ---
+
 
 # Covers Or Tribute Bands to Make a Thing
 

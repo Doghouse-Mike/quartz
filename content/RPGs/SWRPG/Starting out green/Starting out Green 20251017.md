@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20251017.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20251017
 title: Starting out Green 20251017
 created: 2025-10-17T00:00:00
 modified: 2026-07-21T23:44:22
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting out Green 20251017
 
@@ -27,7 +28,7 @@ Ship's been given the once over, we've figured out how to change the transponder
 
 MSE droid is fixed and ready to roll.
 
-Make it into the base easy enough, the Imperials _entirely_ believe that Zarlo is meant to be there and KD is here to check on the shields n things
+Make it into the base easy enough, the Imperials *entirely* believe that Zarlo is meant to be there and KD is here to check on the shields n things
 
 Zarlo goes to the server room, alarm goes off en route, courtesy of Buzzsaw's crew on the attack.
 
@@ -59,7 +60,7 @@ Pick Zarlo up (with most of the download, but not quite all), throw some shots f
 
 Alliance command send congrats, Buzzsaw's crew wants a meet/debrief (tomorrow). Command's sending us a backup transponder for the ship, so we'll be able to switch between em at will.
 
-Command's also loosening the reigns a bunch. Wants help getting our people free that were captured in Iziz, but after that we're kinda cut loose to pick and choose how we help the rebellion. Zarlo has _really_ had enough of jungles.
+Command's also loosening the reigns a bunch. Wants help getting our people free that were captured in Iziz, but after that we're kinda cut loose to pick and choose how we help the rebellion. Zarlo has *really* had enough of jungles.
 
 10XP for the session
 

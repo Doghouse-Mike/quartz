@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Swift notes.md
+permalink: /Swift notes
 title: Swift Notes
 created: 2026-03-12T17:25:10
 modified: 2026-07-21T23:20:49
@@ -13,6 +13,7 @@ tags:
   - code
 ---
 
+
 # Swift Notes
 
 ## 100 Days of Swift:
@@ -21,7 +22,7 @@ tags:
 
 ### Day 1
 
-_Variable_'s you can change their _value_ whenever
+*Variable*'s you can change their *value* whenever
 
 var name = "Ted"
 
@@ -37,7 +38,7 @@ name = "Keeley"
 
 Or whatever and "Ted" will be forgotten about
 
-If don't ever want to change the _value_, can use a _constant_ instead
+If don't ever want to change the *value*, can use a *constant* instead
 
 ```swift
 let character = "Daphne"
@@ -45,7 +46,7 @@ let character = "Daphne"
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260626T183839354Z.png)
 
-It won't let you change the _value_ of the _character_ because that's set as a _constant_.
+It won't let you change the *value* of the *character* because that's set as a *constant*.
 
 ```swift
 var greeting = "Hello, playground"
@@ -161,7 +162,7 @@ Remember that those are case sensitive though. So prefix "a day" or suffix "JPG"
 
 ## Below Here is Stuff from Donking Around in Swift Playgrounds without Really Knowing What I'm Doing.
 
-[[Boolean]] is either true OR false. Meaning we can write _conditional code_. If
+[[Boolean]] is either true OR false. Meaning we can write *conditional code*. If
 
 true, the "If" bit will run, if false, the "else" bit will run.
 
@@ -235,7 +236,7 @@ EG (with a loop):
 >
 > ! NOT - makes it the opposite, so the condition must be false
 >
-> || OR - if _either_ condition is true, code will run
+> || OR - if *either* condition is true, code will run
 
 ### Logical Operators
 
@@ -317,13 +318,13 @@ Eg:
 
 Thing I forget is you gotta do "nameofvariable = nameofvariable + 1" or whatevers, NOT just "nameofvariable + 1"
 
-A _Type_ is like a blueprint.
+A *Type* is like a blueprint.
 
-Has features called _properties_ - Like defined variables
+Has features called *properties* - Like defined variables
 
-Has behaviours called _methods_ - Like defined functions
+Has behaviours called *methods* - Like defined functions
 
-An _Instance_ is like a house built from said blueprint. In this example, "blueportal" and "pinkportal" are _instances_, "isActive" is the _state_
+An *Instance* is like a house built from said blueprint. In this example, "blueportal" and "pinkportal" are *instances*, "isActive" is the *state*
 
 > [!code]
 > bluePortal.isActive = false
@@ -471,9 +472,9 @@ Pull()
 
 ### Parameters
 
-Have an input value to function - _type_
+Have an input value to function - *type*
 
-When calling the function, pass an _argument_ that customises HOW it runs
+When calling the function, pass an *argument* that customises HOW it runs
 
 > [!code]
 > let expert = Expert()
@@ -523,6 +524,8 @@ When calling the function, pass an _argument_ that customises HOW it runs
 >
 > }
 >
+>
+>
 > expert.turnLeft()
 >
 > expert.turnLeft()
@@ -568,11 +571,13 @@ Deffo a little bit lost to start with
 > [!code]
 > import SwiftUI
 >
-> /_#-code-walkthrough(1.first)_/
 >
-> struct/_#-code-walkthrough(1.introView)_/ IntroView: /_#-code-walkthrough(1.introView)_/ View {
 >
->     /_#-code-walkthrough(1.body)_/
+> /*#-code-walkthrough(1.first)*/
+>
+> struct/*#-code-walkthrough(1.introView)*/ IntroView: /*#-code-walkthrough(1.introView)*/ View {
+>
+>     /*#-code-walkthrough(1.body)*/
 >
 >     var body: some View {
 >
@@ -582,35 +587,37 @@ Deffo a little bit lost to start with
 >
 >         //#-learning-task(modifierWalkthrough)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(addFriend)
 >
 >         //#-learning-task(modifier)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(changeText)
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         Text("Bonsoir, Amigo.")
 >
 >         Text ("here is some more text")
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         //#-learning-task(textElement)
 >
 >     }
 >
->     /_#-code-walkthrough(1.body)_/
+>     /*#-code-walkthrough(1.body)*/
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
 >
-> struct IntroView\_Previews: PreviewProvider {
+>
+> /*#-code-walkthrough(1.preview)*/
+>
+> struct IntroView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -624,19 +631,20 @@ Deffo a little bit lost to start with
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
+> /*#-code-walkthrough(1.preview)*/
 >
-> /_#-code-walkthrough(1.first)_/
+> /*#-code-walkthrough(1.first)*/
 
 > [!code]
 >
 > import SwiftUI
 >
-> /_#-code-walkthrough(1.first)_/
 >
-> struct/_#-code-walkthrough(1.introView)_/ IntroView: /_#-code-walkthrough(1.introView)_/ View {
+> /*#-code-walkthrough(1.first)*/
 >
->     /_#-code-walkthrough(1.body)_/
+> struct/*#-code-walkthrough(1.introView)*/ IntroView: /*#-code-walkthrough(1.introView)*/ View {
+>
+>     /*#-code-walkthrough(1.body)*/
 >
 >     var body: some View {
 >
@@ -646,17 +654,17 @@ Deffo a little bit lost to start with
 >
 >         //#-learning-task(modifierWalkthrough)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(addFriend)
 >
 >         //#-learning-task(modifier)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(changeText)
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         Text("Bonsoir, Amigo.")
 >
@@ -668,19 +676,21 @@ Deffo a little bit lost to start with
 >
 >             .scaledToFit()
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         //#-learning-task(textElement)
 >
 >     }
 >
->     /_#-code-walkthrough(1.body)_/
+>     /*#-code-walkthrough(1.body)*/
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
 >
-> struct IntroView\_Previews: PreviewProvider {
+>
+> /*#-code-walkthrough(1.preview)*/
+>
+> struct IntroView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -694,9 +704,9 @@ Deffo a little bit lost to start with
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
+> /*#-code-walkthrough(1.preview)*/
 >
-> /_#-code-walkthrough(1.first)_/
+> /*#-code-walkthrough(1.first)*/
 
 ## Hstacks
 
@@ -706,11 +716,13 @@ Let you place a view within another view. Or something?
 >
 > import SwiftUI
 >
-> /_#-code-walkthrough(1.first)_/
 >
-> struct/_#-code-walkthrough(1.introView)_/ IntroView: /_#-code-walkthrough(1.introView)_/ View {
 >
->     /_#-code-walkthrough(1.body)_/
+> /*#-code-walkthrough(1.first)*/
+>
+> struct/*#-code-walkthrough(1.introView)*/ IntroView: /*#-code-walkthrough(1.introView)*/ View {
+>
+>     /*#-code-walkthrough(1.body)*/
 >
 >     var body: some View {
 >
@@ -724,17 +736,17 @@ Let you place a view within another view. Or something?
 >
 >         //#-learning-task(modifierWalkthrough)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(addFriend)
 >
 >         //#-learning-task(modifier)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(changeText)
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         Text("Bonsoir, Amigo.")
 >
@@ -746,19 +758,21 @@ Let you place a view within another view. Or something?
 >
 >             .scaledToFit()
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         //#-learning-task(textElement)
 >
 >     }
 >
->     /_#-code-walkthrough(1.body)_/
+>     /*#-code-walkthrough(1.body)*/
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
 >
-> struct IntroView\_Previews: PreviewProvider {
+>
+> /*#-code-walkthrough(1.preview)*/
+>
+> struct IntroView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -772,9 +786,9 @@ Let you place a view within another view. Or something?
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
+> /*#-code-walkthrough(1.preview)*/
 >
-> /_#-code-walkthrough(1.first)_/
+> /*#-code-walkthrough(1.first)*/
 
 So like this, the image appears beside the text, rather than above/below it. Guessing the "h" in hstack refers to "horizontal". So they get arranged horizontally rather than vertically.
 
@@ -782,11 +796,13 @@ So like this, the image appears beside the text, rather than above/below it. Gue
 >
 > import SwiftUI
 >
-> /_#-code-walkthrough(1.first)_/
 >
-> struct/_#-code-walkthrough(1.introView)_/ IntroView: /_#-code-walkthrough(1.introView)_/ View {
 >
->     /_#-code-walkthrough(1.body)_/
+> /*#-code-walkthrough(1.first)*/
+>
+> struct/*#-code-walkthrough(1.introView)*/ IntroView: /*#-code-walkthrough(1.introView)*/ View {
+>
+>     /*#-code-walkthrough(1.body)*/
 >
 >     var body: some View {
 >
@@ -806,35 +822,39 @@ So like this, the image appears beside the text, rather than above/below it. Gue
 >
 >         //#-learning-task(modifierWalkthrough)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(addFriend)
 >
 >         //#-learning-task(modifier)
 >
->         /_#-code-walkthrough(2.bothModifiers)_/
+>         /*#-code-walkthrough(2.bothModifiers)*/
 >
 >         //#-learning-task(changeText)
 >
->         /_#-code-walkthrough(1.text)_/
+>         /*#-code-walkthrough(1.text)*/
 >
 >         Text("Bonsoir, Amigo.")
 >
 >         Text ("here is some more text")
 >
->         /_#-code-walkthrough(1.text)_/
+>
+>
+>         /*#-code-walkthrough(1.text)*/
 >
 >         //#-learning-task(textElement)
 >
 >     }
 >
->     /_#-code-walkthrough(1.body)_/
+>     /*#-code-walkthrough(1.body)*/
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
 >
-> struct IntroView\_Previews: PreviewProvider {
+>
+> /*#-code-walkthrough(1.preview)*/
+>
+> struct IntroView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -848,15 +868,18 @@ So like this, the image appears beside the text, rather than above/below it. Gue
 >
 > }
 >
-> /_#-code-walkthrough(1.preview)_/
+> /*#-code-walkthrough(1.preview)*/
 >
-> /_#-code-walkthrough(1.first)_/
+> /*#-code-walkthrough(1.first)*/
 
 Views in views in view. It's views all the way down:
 
 > [!code]
 >
+>
 > import SwiftUI
+>
+>
 >
 > struct FriendDetailView: View {
 >
@@ -892,7 +915,9 @@ Views in views in view. It's views all the way down:
 >
 > }
 >
-> struct FriendDetailView\_Previews: PreviewProvider {
+>
+>
+> struct FriendDetailView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -906,11 +931,13 @@ Views in views in view. It's views all the way down:
 >
 > }
 
-So with _this_, the image and text appear side by side, but because both sets of text are in a vstack _inside_ the hstack, the text remains vertically aligned to each other, but horizontally in relation to the image
+So with *this*, the image and text appear side by side, but because both sets of text are in a vstack *inside* the hstack, the text remains vertically aligned to each other, but horizontally in relation to the image
 
 > [!code]
 >
 > import SwiftUI
+>
+>
 >
 > struct FriendDetailView: View {
 >
@@ -950,7 +977,9 @@ So with _this_, the image and text appear side by side, but because both sets of
 >
 > }
 >
-> struct FriendDetailView\_Previews: PreviewProvider {
+>
+>
+> struct FriendDetailView_Previews: PreviewProvider {
 >
 >     static var previews: some View {
 >
@@ -968,6 +997,8 @@ Can mix n match, so the start of this'll get the image on top of two separate te
 
 > [!code]
 > import SwiftUI
+>
+>
 >
 > struct ExperimentView: View {
 >
@@ -1037,7 +1068,7 @@ Can mix n match, so the start of this'll get the image on top of two separate te
 >
 >     }
 >
->     struct ExperimentView\_Previews: PreviewProvider {
+>     struct ExperimentView_Previews: PreviewProvider {
 >
 >         static var previews: some View {
 >

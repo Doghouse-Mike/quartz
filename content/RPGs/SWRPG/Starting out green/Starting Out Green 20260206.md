@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260206.md
+permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20260206
 title: Starting Out Green 20260206
 created: 2026-02-06T00:00:00
 modified: 2026-07-21T23:43:55
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting Out Green 20260206
 
@@ -39,13 +40,13 @@ While this has been going on, KD's been building a bit of a workshop into the sh
 
 Rimer paid a visit to the Darasted village, just a check in. They're relieved that Iziz is out of Imperial hands. Village repairs and stuff are holding up, but they are in need of more building materials. They've got herbs and medical supplies to offer in trade. "Organic" stim packs?
 
-Buzzsaw's guys say they're doing ok. Some run ins with [Black Sun](https://starwars.fandom.com/wiki/Black_Sun) as they move in to fill the power vacuum. Could probably use some _unofficial_ support from higher up. We may have a contact with Black Sun, potentially influence them to convince them they don't want to bother with Iziz.
+Buzzsaw's guys say they're doing ok. Some run ins with [Black Sun](https://starwars.fandom.com/wiki/Black_Sun) as they move in to fill the power vacuum. Could probably use some *unofficial* support from higher up. We may have a contact with Black Sun, potentially influence them to convince them they don't want to bother with Iziz.
 
 Deffo need some backup though.
 
 Gav's gonna pass all that up the chain.
 
-Building [a wall](https://en.wikipedia.org/wiki/Berlin_Wall) is _not_ a great idea.
+Building [a wall](https://en.wikipedia.org/wiki/Berlin_Wall) is *not* a great idea.
 
 Potentially get the extra Alliance bods in then reach out to Black Sun when we've got a bit more weight on our side.
 
@@ -53,17 +54,15 @@ Potentially get the extra Alliance bods in then reach out to Black Sun when we'v
 
 ### Tablets
 
-```
--Trip to Iziz to go to the library
+	-Trip to Iziz to go to the library
 
--also they're solid platinum, so raw materials
+	-also they're solid platinum, so raw materials
 
--Probably worth more to a collector though
+	-Probably worth more to a collector though
 
-	- which is maybe what the Emperor wanted all along
+		- which is maybe what the Emperor wanted all along
 
-	
-```
+		
 
 Willie wanted to get on the comms about them and some other stuff, see what can be found out.
 
@@ -81,7 +80,7 @@ Land in one piece. Repairs are underway at the spaceport. None of the staff are 
 
 They do try to shake us down again. We attempt to convince them that due to our valuable contributions to the city they should let us off, it was not an overwhelming success.
 
-Gamorreans walk out to back him up. 100cr to park. Zarlo forks over 150 but makes it clear that we _haven't been here_. He just wants to make sure everyone gets fed.
+Gamorreans walk out to back him up. 100cr to park. Zarlo forks over 150 but makes it clear that we *haven't been here*. He just wants to make sure everyone gets fed.
 
 The guards are 100% Black Sun. One has a mole on his left jowl, the other looks bored. They're both packing pikes and blasters. We clock a few hoses laying around the place that would start venting pretty good if damaged. The company patching up the place seems local "Iziz WeFix It". Otherwise kinda generic building supplies, nothing notable apart from the barrel on legs as a cement mixer substitute. Wurnco duracrete mixers/suppliers spotted.
 
@@ -99,11 +98,11 @@ A card falls out of the first book Rimer picks up, belonging to a professor at t
 
 Zarlo's asking whether he did the right thing with "the prisoner". Rimer's trying to reassure him. Figures out/fesses up that it's his sister that he's talking about. The last Imperial they met got shot straight up, so that's progress! Zarlo's reminiscing. There's been lots of shooting. Lots of stabbing. Up close n personal stylee. Heost his group a while ago, and almost got captured himself, so prefers keeping his distance now. This situation has brought it all back face to face.
 
-Rimer's reassuring him on the benefit and integral part he's played with us. Zarlo's got the pain and destruction going on. We only do this because we're insane. If he's ever harsh to us, it's because he's trying to fix what's been broken. The nastier stuff comes out when he's _not asking that question_.
+Rimer's reassuring him on the benefit and integral part he's played with us. Zarlo's got the pain and destruction going on. We only do this because we're insane. If he's ever harsh to us, it's because he's trying to fix what's been broken. The nastier stuff comes out when he's *not asking that question*.
 
 Rimer makes the comparison to Buzzsaw's crew, and the losses they've faced, and that we're better than that.
 
-Zarlo _shares his dreams with ghosts_. He's glad we're here though.
+Zarlo *shares his dreams with ghosts*. He's glad we're here though.
 
 Stupid books turning us introspective!
 
@@ -119,9 +118,9 @@ KD's fully collar up, hat on.
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235243246Z.jpg)
 
-In the bar, Black Sun are _not_ keeping a low profile, blatant insignia on display. We don't attract a lot of attention on our way in though, the boys head to the Sabacc tables.
+In the bar, Black Sun are *not* keeping a low profile, blatant insignia on display. We don't attract a lot of attention on our way in though, the boys head to the Sabacc tables.
 
-Zarlo buys a round for the whole place. Is he trying to bankrupt us? Do some general ingratiating, chit chat etc. This does not go well, but we _do_ win 200cr. We also pick up some names/info of business that have been rolled over since the fall. Or rise? Trying to pick up on where any sort of paper trail could be.
+Zarlo buys a round for the whole place. Is he trying to bankrupt us? Do some general ingratiating, chit chat etc. This does not go well, but we *do* win 200cr. We also pick up some names/info of business that have been rolled over since the fall. Or rise? Trying to pick up on where any sort of paper trail could be.
 
 Local business owners are disgruntled, but the general populace seem happy enough. Buzzsaw's guys are not great at the whole "hearts and minds" bit.
 
@@ -141,7 +140,7 @@ Leaning heavily into needing more Alliance support.
 
 > Side bar on the palace. Was initially an actual Royal Family, but were puppets of the Empire.
 
-We _could_ get some recordings (recon drones, bugs) to show the BS being oppressive. Peg thinks the locals would need a lot of support to stand up, would need to sway the local sentiment.
+We *could* get some recordings (recon drones, bugs) to show the BS being oppressive. Peg thinks the locals would need a lot of support to stand up, would need to sway the local sentiment.
 
 Zarlo's eating the spiciest food he can get.
 

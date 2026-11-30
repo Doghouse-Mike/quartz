@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20251119.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20251119
 title: SWRPG Session 12
 created: 2025-11-19T00:00:00
 modified: 2026-09-04T14:01:03
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # SWRPG Session 12
 
@@ -41,7 +42,7 @@ Snowy told em we were after samples
 
 Reminder, Mouth was with us as extra muscle
 
-The locals said the virus was affecting people at night. Sounded like a double tap situation.
+The locals said the virus was affecting people at night. Sounded like a double tap situation.  
 
 Warned to watch out for Nero near the hotel, his gang were thievy.
 
@@ -97,7 +98,7 @@ Got the map out, she marked it out on the datapad. Not sure of exact location, b
 
 Head there, see who's in the lab, if they have any info, or scour their systems etc for data/samples.
 
-Oh yea, banged Deebo out, let her have a look. Nira was anxious of nosy people. But we _were_ told to bring it here.
+Oh yea, banged Deebo out, let her have a look. Nira was anxious of nosy people. But we *were* told to bring it here.
 
 Some back n forth, most suspicious.
 
@@ -111,7 +112,7 @@ She was on the mend after the ship debacle, but still unconscious.
 
 Deebo's message contained info about fuel for the deathstar's weapon. Had a renewable energy source that was mothballed by the empire. These were the plans/method of producing that. The alliance planned to use it to help, provide power across the galaxy for deprived places/break the monopoly/make the empire look bad etc.
 
-Reminder that Ed _also_ had these plans encoded in his brain box.
+Reminder that Ed *also* had these plans encoded in his brain box.
 
 Overnighted in the hospital for safety.
 

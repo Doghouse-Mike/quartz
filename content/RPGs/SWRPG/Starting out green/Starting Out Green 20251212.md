@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20251212.md
+permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20251212
 title: Starting Out Green 20251212
 created: 2025-12-12T00:00:00
 modified: 2026-07-21T23:44:10
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting Out Green 20251212
 
@@ -45,7 +46,7 @@ Transport turns on us, firing off its concussion missiles. Misses us good
 
 Willie brings us in closer to em, performing evasive actions on the way.
 
-We are all learning how ship combat works _together_.
+We are all learning how ship combat works *together*.
 
 > Reminder The Alexandrian has a nifty [quick reference guide](https://www.thealexandrian.net/creations/misc/star-wars-force-and-destiny-cheat-sheet.pdf) and today we have been making extensive use of the "Starship Actions" bit:
 > ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235412683Z.png)
@@ -56,13 +57,11 @@ We board the ship. No resistance. Willie gets into the ship computer, no droids 
 
 Crew is:
 
-```
--Tybec Tyff
+	-Tybec Tyff
 
--Haro Dessik
+	-Haro Dessik
 
-- Kira Grey
-```
+	- Kira Grey
 
 Rimer checks out the prisoners medically, one of em's in pretty bad shock, rest of em are pretty much ok.
 
@@ -96,7 +95,7 @@ Asks her what she's doing on the ship, and how long she's been doing it.
 
 This assignment comes after a demotion, probably the same reason she's on the bounty board. Not much more.
 
-There was an incident _while_ she was with ISB.
+There was an incident *while* she was with ISB.
 
 \~3 months between dead end runs to/from Kashyyk.
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Shows KD would watch.md
+permalink: /RPGs/SWRPG/Starting out green/Shows KD would watch
 title: Shows KD Would Watch
 created: 2026-02-06T21:45:46
 modified: 2026-07-21T23:45:03
@@ -12,9 +12,10 @@ Tags:
   - characters
 ---
 
+
 # Shows KD Would Watch
 
-Just thinking with the recent trip to the city, he'd have had unfettered access to the holonet for the first time. And in a murderbot stylee, the _entertainment feeds_.
+Just thinking with the recent trip to the city, he'd have had unfettered access to the holonet for the first time. And in a murderbot stylee, the *entertainment feeds*.
 
 ## Primp My Ride
 
@@ -30,8 +31,8 @@ Is a show about the early days of humans exploring the galaxy. Not historically 
 - The Hydian Way's Got Talent (spoiler, it does not)
 - The Great Talus Bakeoff - "One kitchen. Two moons. Infinite pastries."
 - Chums
-  - "Why does Ross, the largest friend, not simply eat the other five?"
-  - This could also be a version of [Furends](https://youtu.be/VyxmfWtgvuY?si=UBZM51pMXndm1LXS\&t=60), about some [Shistavanen](https://star-wars-rpg-ffg.fandom.com/wiki/Shistavanen) (or similar) living in some classy upper level of Coruscant (or somewhere)
+	- "Why does Ross, the largest friend, not simply eat the other five?"
+	- This could also be a version of [Furends](https://youtu.be/VyxmfWtgvuY?si=UBZM51pMXndm1LXS&t=60), about some [Shistavanen](https://star-wars-rpg-ffg.fandom.com/wiki/Shistavanen) (or similar) living in some classy upper level of Coruscant (or somewhere)
 - The Fresh Prince of Nar Shaddar
 - North Park
 - ISB: Special Victims Unit - "In the Galactic Empire's justice system, some crimes are especially treasonous."

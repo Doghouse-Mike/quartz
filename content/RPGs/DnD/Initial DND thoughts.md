@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/DnD/Initial DND thoughts.md
+permalink: /RPGs/DnD/Initial DND thoughts
 title: Initial DND Thoughts
 created: 2026-03-27 21:48:03
 modified: 2026-07-12 00:49:34
@@ -8,6 +8,7 @@ published: 2026-07-21T22:17:24.983Z
 tags: []
 Tags: rpg
 ---
+
 
 # Initial DND Thoughts
 
@@ -19,7 +20,7 @@ Other than video games though, I know not what I do. So, some ideas for characte
 
 Ya know, cos stereotypes are boring. Left the tribe because he wants to sing.
 
-The racial strength+constitution bonuses do kinda make up for areas bards are traditionally weak in. Thinking like Joe Strummer/Tim Armstrong; not necessarily particularly _good_ at the musical part, but somehow pulls it off anyway. And also smacks stuff pretty hard.
+The racial strength+constitution bonuses do kinda make up for areas bards are traditionally weak in. Thinking like Joe Strummer/Tim Armstrong; not necessarily particularly *good* at the musical part, but somehow pulls it off anyway. And also smacks stuff pretty hard.
 
 ## Monk
 
@@ -27,7 +28,7 @@ Possibly half-orc too, dumped at the monastery as a baby, heads out into the wor
 
 Monk/bard viable?
 
-Ooh, short swords ([and others](https://www.dndbeyond.com/classes/11-monk)) count as _Monk weapons_, so don't _have_ to go unarmed. Could be an old fella wandering the land with a quarterstaff, then "oops, everyone's dead".
+Ooh, short swords ([and others](https://www.dndbeyond.com/classes/11-monk)) count as *Monk weapons*, so don't *have* to go unarmed. Could be an old fella wandering the land with a quarterstaff, then "oops, everyone's dead".
 
 ## Others
 
@@ -39,7 +40,7 @@ Rogue maybe? I know rogues.
 
 ### Paladin
 
-Paladin could be _interesting_. Kinda the OG [Adeptus Astartes](https://warhammer40k.fandom.com/wiki/Space_Marines). Might get a bit one-dimensional with the whole Oath palaver. Lead us, warleader, the streets will flow with the blood of the non-believers, etc. Maybe a bit reliant on decent equipment for maximum tankness. Could lean into [Callahan](https://stephenking.fandom.com/wiki/Donald_Callahan) vibes too, with the whole "holy symbol" shtick.
+Paladin could be *interesting*. Kinda the OG [Adeptus Astartes](https://warhammer40k.fandom.com/wiki/Space_Marines). Might get a bit one-dimensional with the whole Oath palaver. Lead us, warleader, the streets will flow with the blood of the non-believers, etc. Maybe a bit reliant on decent equipment for maximum tankness. Could lean into [Callahan](https://stephenking.fandom.com/wiki/Donald_Callahan) vibes too, with the whole "holy symbol" shtick.
 
 Bonus healing, decent charisma, so party face potential too.
 
@@ -79,14 +80,14 @@ Charlatan could be fun for anyone. Rogue or Bard makes most sense though.
 
 Criminal->Spy could be good for a bard too. Used to be attached to the court of so and so, espionage etc had to get out fast.
 
-Picking Entertainer for a bard seems _a bit_ too basic.
+Picking Entertainer for a bard seems *a bit* too basic.
 
-Guild Artisan _sounds_ boring, but maybe a cartographer got bored/inspired looking at maps and decided to go and actually see these places. The access to political powers could be handy.
+Guild Artisan *sounds* boring, but maybe a cartographer got bored/inspired looking at maps and decided to go and actually see these places. The access to political powers could be handy.
 
-Hermit could work for the monk/paladin. Secluded monastery yada yada. Mostly noting because it'd be hilarious if the "unique and powerful discovery" they unearthed was the fourth wall. Trying to convince the other _characters_ that nothing matters because someone else is pulling the strings, and everything is ultimately decided on the roll of a dice. Ooh, that could work for a rogue too. Ala Matt from Wheel of Time, hearing the dice rattling.
+Hermit could work for the monk/paladin. Secluded monastery yada yada. Mostly noting because it'd be hilarious if the "unique and powerful discovery" they unearthed was the fourth wall. Trying to convince the other *characters* that nothing matters because someone else is pulling the strings, and everything is ultimately decided on the roll of a dice. Ooh, that could work for a rogue too. Ala Matt from Wheel of Time, hearing the dice rattling.
 
-Noble = Stede _fucking_ Bonnet.
+Noble = Stede *fucking* Bonnet.
 
-Outlander for a Callahan? Wandered in from another plane of existence/level of The Tower? Ooh, Callahan could be a cleric. Might have to look at them again, skipped em before because _boring_
+Outlander for a Callahan? Wandered in from another plane of existence/level of The Tower? Ooh, Callahan could be a cleric. Might have to look at them again, skipped em before because *boring*
 
 Sailor could be interesting for a Bard. Like Frenchie. Gives options for running into the crew/captain at some point (or not, because they all died). Sole survivor of the legendary INSERT SHIP NAME.

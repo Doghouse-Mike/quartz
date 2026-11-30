@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /runx songs stuck in my head.md
+permalink: /runx songs stuck in my head
 title: Runx Songs Stuck in My Head
 created: 2021-03-02T09:04:00
 modified: 2026-07-21T23:24:16
@@ -8,6 +8,7 @@ published: 2026-07-21T22:24:17.261Z
 tags:
   - music
 ---
+
 
 # Runx Songs Stuck in My Head
 

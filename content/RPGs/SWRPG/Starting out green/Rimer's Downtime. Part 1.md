@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Rimer's Downtime. Part 1.md
+permalink: /RPGs/SWRPG/Starting out green/Rimer's Downtime. Part 1
 title: Rimer's Downtime. Part 1
 created: 2026-01-23T00:00:00
 modified: 2026-07-21T23:45:14
@@ -12,13 +12,14 @@ Tags:
   - characters
 ---
 
+
 # Rimer's Downtime. Part 1
 
-After the joys of [[RPGs/SWRPG/Starting out green/Starting Out Green 20260123|combining the artefacts]] last session
+After the joys of [[RPGs/SWRPG/Starting out green/Starting Out Green 20260123\|combining the artefacts]] last session
 
 Relief.
 
-_Sheer kriffing relief!_
+*Sheer kriffing relief!*
 
 That evening Rimer drifted into a deep sleep, the most restful sleep in some time.
 

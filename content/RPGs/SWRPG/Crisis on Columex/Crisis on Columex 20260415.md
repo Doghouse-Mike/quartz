@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260415.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260415
 title: Crisis on Columex 20260415
 created: 2026-04-15T00:00:00
 modified: 2026-07-21T23:42:30
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Crisis on Columex 20260415
 
@@ -31,7 +32,7 @@ See this excellent map:
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T134752034Z.png)
 
-Ed pointed em out, wasn't sure if they were to keep things _in_, or to keep people out.
+Ed pointed em out, wasn't sure if they were to keep things *in*, or to keep people out.
 
 Door to ops was locked, popped our code cylinder into the lock, it still prompted us for a code.
 
@@ -83,7 +84,7 @@ It was a bit tight in the lift, but everyone fit. Convinced the Droid that his n
 
 Creeeeeeek went the doors.
 
-Downstairs was a _mess_. Some working terminals, datapads strewn around, the lights were flickering, but visibility was ok. Some overturned desks n stuff, a few bods dotted around.
+Downstairs was a *mess*. Some working terminals, datapads strewn around, the lights were flickering, but visibility was ok. Some overturned desks n stuff, a few bods dotted around.
 
 Outer area was raised (purple), desks n stuff in a bit in the centre. Computers, other equipment. The lab was in the bottom right corner. This was where our tube man was.
 
@@ -111,7 +112,7 @@ The body in the tube was grown from Voss' samples, before she quit.
 
 Dr Guy took over the project, continuing production, staff started to get sick, die, then come back. 55 samples were produced, there were 50 remaining here.
 
-The samples were the "pure" version, in vials. _This_ was what Jax was after.
+The samples were the "pure" version, in vials. *This* was what Jax was after.
 
 Heard some crunchy sounds coming from back near the lift, our droid friend had picked up a Twi-Lek. Oh no, it was Dr Voss!
 
@@ -119,7 +120,7 @@ Convinced the droid to stop choking her, and to put her down, but keep hold of h
 
 Snowy was trying to get info out of her. She got out, but couldn't forget about what she'd enabled. Snuck in, and had been hiding in the lift shaft, planning to destroy the lab/wipe all records.
 
-Maybe together Voss and Snowy could find a cure? _This_ lab was the best place to work on one.
+Maybe together Voss and Snowy could find a cure? *This* lab was the best place to work on one.
 
 Snowy was disappointed with Voss. She wanted to make it up if she managed to get out of this alive.
 

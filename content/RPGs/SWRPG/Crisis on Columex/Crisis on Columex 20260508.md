@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260508.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260508
 title: Crisis on Columex 20260508
 created: 2026-05-08T00:00:00
 modified: 2026-10-21T11:58:19
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Crisis on Columex 20260508
 
@@ -49,9 +50,7 @@ All the action appeared to have awoken something in the sectioned off room (to t
 
 Mouth opened up on Hostile Three again. Began shooting wild, [took a minute to collect himself](https://star-wars-rpg-ffg.fandom.com/wiki/Natural_Commando_talent), and melted stuff, punching some holes in that armour.
 
-```
-((13 damage twice! There was a Triumph *and* a Despair in there too.))
-```
+	((13 damage twice! There was a Triumph *and* a Despair in there too.))
 
 Then realised some of the shots from his initial flurry had hit K3, pushing him [towards the brink](https://sw-eote-srd.vercel.app/personal/status-recovery/critical-injuries#:~:text=At%20the%20Brink:%20The%20target%20suffers%201%20Strain%20each%20time%20they%20perform%20an%20action.).
 
@@ -108,7 +107,7 @@ Time to go full loot goblin!
 ### Loot
 
 - 1 complete set of the armour from among the three
-  - Death trooper armour
+	- Death trooper armour
 - 2x [e-11d blaster carbines](https://star-wars-rpg-ffg.fandom.com/wiki/E-11D_Blaster_Carbine)
 - 2x frag grenades
 - 2x thermal detonators (!)

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Nira Keth.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Nira Keth
 title: Nira Keth
 created: 2026-06-26T00:47:37
 modified: 2026-07-21T23:41:36
@@ -11,6 +11,7 @@ Tags:
   - StarWars
   - characters
 ---
+
 
 # Nira Keth
 
@@ -77,37 +78,37 @@ Sat Soomah. Old school friend. Her dad took Nira in after the death of her dad, 
 ## Questions to Answer:
 
 - What type of clothing does your character typically wear?
-  - Things with pockets. Cargo pants/shorts. Vest with pockets. Utility Belt. Loves a fucking pocket.
+	- Things with pockets. Cargo pants/shorts. Vest with pockets. Utility Belt. Loves a fucking pocket.
 - Does your character have any distinguishing marks? If so, what are they?
-  - Face tattoos.
+	- Face tattoos.
 - What is your favorite/least favorite food?
-  - Cactus stew is the best
-  - Meat is the worst
+	- Cactus stew is the best
+	- Meat is the worst
 - Are you married, dating, etc? How serious is it?
-  - No
+	- No
 - Who is your best friend?
-  - Sat Sumah
+	- Sat Sumah
 - Do you have any enemies? Who are they?
-  - That Dolan fella.
+	- That Dolan fella.
 - Have you ever encountered storm troopers?
-  - Only to run away from
+	- Only to run away from
 - Has any member of your family ever been taken prisoner?
-  - Nope
-- Where were you, and what were you doing when the Emperor came to power? (~19 years ago)
-  - Kid in school, growing up on Telos
+	- Nope
+- Where were you, and what were you doing when the Emperor came to power? (\~19 years ago)
+	- Kid in school, growing up on Telos
 - If a super villain threatened your family, would you kill him/her?
-  - Yea, kinda working on it
+	- Yea, kinda working on it
 - If you could only save one, a bus full of people being dangled off a bridge or your girlfriend being dangled off the same bridge, who would you save, and why? (aka the Spider-Man question)
-  - Bus full of people
+	- Bus full of people
 - How far would you go to protect your wealth?
-  - Ain't got none. But if did have, not very far, there are more important things in life.
+	- Ain't got none. But if did have, not very far, there are more important things in life.
 - Personality traits
-  - Short tempered
-  - Irrational
+	- Short tempered
+	- Irrational
 - Ideals
-  - Don't be a dick
+	- Don't be a dick
 - Bond
 - Flaw
-  - Quick to react without thinking it through
+	- Quick to react without thinking it through
 - What to do they want?
-  - Travel, see the galaxy, be free
+	- Travel, see the galaxy, be free

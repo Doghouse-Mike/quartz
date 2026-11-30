@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20251128.md
+permalink: /RPGs/SWRPG/Starting out green/Starting Out Green 20251128
 title: Starting Out Green 20251128
 created: 2025-11-28T00:00:00
 modified: 2026-07-21T23:44:14
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting Out Green 20251128
 
@@ -21,7 +22,7 @@ Loot some guns n nades
 
 KD cracks the computer, shows they have 3 prisoners, lists of names etc
 
-Empty interrogation room, it's deffo been _used_ recently
+Empty interrogation room, it's deffo been *used* recently
 
 Find the prisoners, Willie nails it, pops some locks, frees em
 
@@ -65,13 +66,13 @@ Some sandbags/barricades around the garrison. Buzzsaw's guys are engaged with em
 
 Willie jetpacks up to a roof
 
-Spots ~15 troopers, (3 minion groups). One of spots is coming and starts shooting our way.
+Spots \~15 troopers, (3 minion groups). One of spots is coming and starts shooting our way.
 
 Willie takes some shots, Zarlo blows some up with a grenade, Rimer throws down suppressing fire, letting KD rush in and demolish a few of em.
 
 Willie's really got the hang of his Jetpack now, we're heading in to the building. Willie shoots some of em, negotiates a surrender.
 
-We _are_ intending to take hostages. Mostly officers/anyone with some authority.
+We *are* intending to take hostages. Mostly officers/anyone with some authority.
 
 Digging into their records, working out where prisoners are taken from here. Last few messages about the base falling, prisoners are taken to Kashyyk (maybe).
 
@@ -89,7 +90,7 @@ Zarlo divulges (to Rimer) that he's looking for someone, a female ISB agent. Mig
 
 Dekmar's been researching. When the two artefacts are brought together (other one being on Dxun), they will fuse, being the only(?) way to destroy the dark side one.
 
-Got an approximate location. It _was_ locked down but is in old temple, so probably not super secure.
+Got an approximate location. It *was* locked down but is in old temple, so probably not super secure.
 
 Got a start made on converting one of the ship's cargo bays into a workshop.
 

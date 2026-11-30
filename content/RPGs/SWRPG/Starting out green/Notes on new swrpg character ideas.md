@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Notes on new swrpg character ideas.md
+permalink: /RPGs/SWRPG/Starting out green/Notes on new swrpg character ideas
 title: Notes on New Swrpg Character Ideas
 created: 2026-02-06T21:46:46
 modified: 2026-07-21T23:45:27
@@ -12,6 +12,7 @@ Tags:
   - characters
 ---
 
+
 # Notes on New Swrpg Character Ideas
 
 If going droid, MC+M will probably be needed to get intellect and brawn to a decent point
@@ -22,7 +23,7 @@ Barabel for fighting
 
 Bith get bonus int and free rank in mechanics
 
-Bosph have extra arms, decent starting brawn _and_ intellect. Decent wounds bonus too
+Bosph have extra arms, decent starting brawn *and* intellect. Decent wounds bonus too
 
 Chev, free rank in mechanics. Mostly enslaved.
 

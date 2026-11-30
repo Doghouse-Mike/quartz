@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Quartz vs images.md
+permalink: /Quartz vs images
 title: Quartz Vs Images
 created: 2026-06-25T23:10:57
 modified: 2026-07-29T21:29:18
@@ -11,6 +11,7 @@ tags:
   - code
   - ai
 ---
+
 
 # Quartz Vs Images
 
@@ -24,7 +25,7 @@ SO, get the images out of local storage, and have them all be links to the hoste
 
 [Notepix](https://github.com/AyushParkara/NotePix) though, was probably closest to doing what I wanted
 
-Why not host the images on GitHub, where quartz is gonna be anyway? Just put em all in a separate repo, et voila, Quartz just worries about links, and doesn't need to diff the actual images. But notepix will only upload _new_ images as they're added. Thus with a bit of back and forth with my work-paid-for Gemini account, I present [Notepixs](https://github.com/Doghouse-Mike/NotePixs)
+Why not host the images on GitHub, where quartz is gonna be anyway? Just put em all in a separate repo, et voila, Quartz just worries about links, and doesn't need to diff the actual images. But notepix will only upload *new* images as they're added. Thus with a bit of back and forth with my work-paid-for Gemini account, I present [Notepixs](https://github.com/Doghouse-Mike/NotePixs)
 
 What if Notepix but with a command pallet option to "Upload all local images in current note"?
 

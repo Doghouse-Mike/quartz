@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Photos/Curbside Jam September 2024.md
+permalink: /Photos/Curbside Jam September 2024
 title: Curbside Jam September 2024
 created: 2026-03-16 23:21:49
 modified: 2026-07-12 00:49:36
@@ -10,6 +10,7 @@ tags:
   - photos
 filmstrip: true
 ---
+
 
 # Curbside Jam September 2024
 
@@ -151,5 +152,4 @@ filmstrip: true
 
 - [[Photos/Curbside Jam March 2023]]
 - [[Photos/Curbside Jam 2021]]
-
 <!-- rhizome:end -->

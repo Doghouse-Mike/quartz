@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Obsidian as a Second Brain video notes.md
+permalink: /Obsidian as a Second Brain video notes
 title: Obsidian as a Second Brain Video Notes
 created: 2025-05-04T00:00:00
 modified: 2026-07-21T23:29:54
@@ -8,6 +8,7 @@ published: 2026-07-21T22:29:57.153Z
 tags:
   - Obsidian
 ---
+
 
 # Obsidian as a Second Brain Video Notes
 
@@ -31,7 +32,7 @@ Not gonna lie actually pretty excited about this again. Might have to do an up e
 
 Didn't make it "Tomorrow" but back once again!
 
-Can link references directly to paragraphs rather than to the entire note by linking straight to the heading. Not entirely clear how to actually _do it_, but can always look that up real quick if/when I want to.
+Can link references directly to paragraphs rather than to the entire note by linking straight to the heading. Not entirely clear how to actually *do it*, but can always look that up real quick if/when I want to.
 
 ^ is the way to link to headings
 
@@ -50,48 +51,46 @@ Useful for catching stuff that might not warrant it's own note, example given is
 ## When Should I Use Links?
 
 - topics/concepts/research articles
-  Concepts, pages, reusable stuff, people
-  Separate nodes
-  More structure
+Concepts, pages, reusable stuff, people
+Separate nodes
+More structure
 
 ## When Should I Use Hashtags?
 
-- Categories _with intent_
-  fundamentally about searchability
-  When you search for something related to a topic, but might not know the structure of how that topic/note/actual [[Writing.md|writing]] will be put together. For more loosely related ideas
-  Keep the categories meaningful. Reasonably specific/_intentional_
-  Ok to use the same tag multiple times within the same document, because _where_ it is will be relevant to the context of when you wrote it. Think of future you trying to track this bit of information down.
-  NOT for archiving.
+- Categories *with intent*
+fundamentally about searchability
+When you search for something related to a topic, but might not know the structure of how that topic/note/actual [[Writing.md\|writing]] will be put together. For more loosely related ideas
+Keep the categories meaningful. Reasonably specific/*intentional*
+Ok to use the same tag multiple times within the same document, because *where* it is will be relevant to the context of when you wrote it. Think of future you trying to track this bit of information down.
+NOT for archiving.
 
 ## [[Zettelkasten]].
 
 ^79e8ce
 
-Could be a bit of a big deal, it's the buzzword I guess, that oughta kinda reinforce/give a name to some of the stuff I've been doing over the years anyway? Maybe? It this is a tale for a different day. For now, it is bed time.
+Could be a bit of a big deal, it's the buzzword I guess, that oughta kinda reinforce/give a name to some of the stuff I've been doing over the years anyway? Maybe? It this is a tale for a different day. For now, it is bed time.  
 
 3 types of note:
 
 1. fleeting note
-   Raw, not distilled, random thought
-   Daily notes
-   Fleeting thoughts, can be referenced from wherever at any time in the future.
+	Raw, not distilled, random thought
+	Daily notes
+	Fleeting thoughts, can be referenced from wherever at any time in the future.
 2. Literature note
-   for articles, books, research, videos maybe. Should be written in own words ideally.
-   Processing the information into my own words helps create a mental model, synthesise the info.
-   Doesn't have to be though, go nuts with the cut n paste
-   Can cover concepts, people, books, articles, videos, etc. Data in.
+	for articles, books, research, videos maybe. Should be written in own words ideally.
+		Processing the information into my own words helps create a mental model, synthesise the info.
+	Doesn't have to be though, go nuts with the cut n paste
+	Can cover concepts, people, books, articles, videos, etc. Data in.
 3. Permanent note
-   Most distilled version of a note
-   Covers a single idea in a few sentences
-   Extremely concise, kind of thing you can memorise.
+	Most distilled version of a note
+	Covers a single idea in a few sentences
+	Extremely concise, kind of thing you can memorise.
 
 3b. Practical notes
 
-```
-Meetings, people, projects
-```
+	Meetings, people, projects
 
-Literature note to capture almost _everything_ about a topic so you can research more when you need it, distilled note covers mostly what you need to know, concisely. Distilled note for the most important parts/concepts, literature note for where that came from almost.
+Literature note to capture almost *everything* about a topic so you can research more when you need it, distilled note covers mostly what you need to know, concisely. Distilled note for the most important parts/concepts, literature note for where that came from almost.
 
 Distilled note doesn't have to be tiny, just the actionable stuff. "Significant summary"
 
@@ -107,7 +106,7 @@ Come click to open in new pane
 
 Can drag n drop from search pane into notes to create links to those notes (or headings)
 
-Path works too, probably more useful for _excluding_ stuff though
+Path works too, probably more useful for *excluding* stuff though
 
 TAGS! Tag pane can be handy for searching for tags. Can come click to select multiple ones.
 
@@ -119,7 +118,7 @@ Footnotes! This'll be handy for uni work.
 
 So this would be a test[^1]
 
-And you can even have the actual footnote text next to each other, and in "reader" mode (and on export?) it'll keep the reference at the bottom, _after_ any further actual writing. This will be fire.
+And you can even have the actual footnote text next to each other, and in "reader" mode (and on export?) it'll keep the reference at the bottom, *after* any further actual writing. This will be fire.
 
 More info on formatting in the official Obsidian help guide.
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250919.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out Green 20250919
 title: Starting out Green 20250919
 created: 2025-09-19T00:00:00
 modified: 2026-07-21T23:44:26
@@ -11,11 +11,12 @@ Tags:
   - StarWars
 ---
 
+
 # Starting out Green 20250919
 
 Dekmar's taken the stuff back to the ship. Dom's out so he's staying there to guard the stuff.
 
-Wasn't Buzzsaw's actual crew Rimer got dragged into, _just_ a Rebel safehouse.
+Wasn't Buzzsaw's actual crew Rimer got dragged into, *just* a Rebel safehouse.
 
 Rimer's on his own though. Rebel that took him in is not a fan, points a blaster at his head, asks him what the hell he's up to.
 
@@ -111,13 +112,13 @@ Plan is for KD and Zarlo to enter in disguise, shut down the shields, call down 
 
 Want to get Buzzsaw's guys to draw troops away from the base. So the infiltration is easier.
 
-Looks like we have a plan of sorts, hit the base in _three days_.
+Looks like we have a plan of sorts, hit the base in *three days*.
 
 Meet the guys at the village, let the villagers know in advance though.
 
 Look into swapping out the ship transponder in advance (or just after the raid?)
 
-Led back to the speeders, head back to the ship with no issues, and fly allll the way back to the base, _finally_.
+Led back to the speeders, head back to the ship with no issues, and fly allll the way back to the base, *finally*.
 
 Cover up the ship in the camo netting.
 
@@ -127,7 +128,7 @@ AT-ST use? Backup for distraction crew.
 
 Zarlo and KD hit the base. Everyone else coordinating Buzzsaw's crew.
 
-```
+``` 
 note to self, call him "Mr Saw" whenever possible
 ```
 

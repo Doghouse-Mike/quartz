@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out green 20250811.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out green 20250811
 title: Starting out Green 20250811
 created: 2025-08-11T00:00:00
 modified: 2026-07-21T23:44:30
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting out Green 20250811
 
@@ -30,17 +31,17 @@ Got an ATAT to play with too. Parked near base, bit donked up
 What we wanna know:
 
 - Who is he spying on?
-  - Admiral Coraline, because he's inept. Intends to usurp his position after sabotaging him.
+	- Admiral Coraline, because he's inept. Intends to usurp his position after sabotaging him.
 - Troop Movements of this sector
 - How to take down the Jarine Base
-  - decent garrison 150+ troopers
-  - Intended to lock down the entire sector from here
-  - Sensitive to aerial bombardment, but does have a ground based shield to protect against that
-  - Could potentially sneak in in the guise of imperials
-  - Gave us his passwords for datapad/base access
-  - There are prisoners but are regularly transferred out (Where TBC)
+	- decent garrison 150+ troopers
+	- Intended to lock down the entire sector from here
+	- Sensitive to aerial bombardment, but does have a ground based shield to protect against that
+	- Could potentially sneak in in the guise of imperials
+	- Gave us his passwords for datapad/base access
+	- There are prisoners but are regularly transferred out (Where TBC)
 - Who are they targeting within the sector?
-  - The base/ Admiral Corlan is also interested in a group of rebels on planet, led by "Buzzsaw", apparently related to Saw Guerrara
+	- The base/ Admiral Corlan is also interested in a group of rebels on planet, led by "Buzzsaw", apparently related to Saw Guerrara
 - Some light torture ensues
 - Got the names of the spies that have been inserted into the rebellion
 
@@ -76,7 +77,7 @@ We know where the safe house is, how'd we approach it?
 
 Off to the city next session, try and nab this other group. Sell some speeders for coin.
 
-Between now and then need to get our requisitions in and make a decision on a ship perhaps.
+Between now and then need to get our requisitions in and make a decision on a ship perhaps.  
 
 10XP granted
 

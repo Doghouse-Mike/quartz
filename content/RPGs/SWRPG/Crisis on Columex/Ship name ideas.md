@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Ship name ideas.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Ship name ideas
 title: Ship Name Ideas
 created: 2026-06-26T00:49:11
 modified: 2026-07-21T23:41:10
@@ -12,16 +12,17 @@ Tags:
   - Ideas
 ---
 
+
 # Ship Name Ideas
 
 - Beggar's Lament
-  - stolen from Foundation, but harks back to that Larry and His Flask song too
+	- stolen from Foundation, but harks back to that Larry and His Flask song too
 - Rendezvous
-  - "Meet you back at the Rendezvous" after a heist gone awry gives us some cover
+	- "Meet you back at the Rendezvous" after a heist gone awry gives us some cover
 - Explosive Decompression
-  - Because it's not a problem for droids
+	- Because it's not a problem for droids
 - The Usual Way Out
-  - as in, "What's our plan?" "The usual way out"
+	 - as in, "What's our plan?" "The usual way out"
 - Redshirt Express
 - 404
 - Cortical Stack

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Cold climate shopping.md
+permalink: /RPGs/SWRPG/Starting out green/Cold climate shopping
 title: Cold Climate Shopping
 created: 2026-02-20T00:00:00
 modified: 2026-07-21T23:46:24
@@ -12,6 +12,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Cold Climate Shopping
 
@@ -86,7 +87,7 @@ Without a tent, we're making resilience checks regularly.
 
 ### Stealth
 
-Cloaking Coat
+ Cloaking Coat
 
 <https://star-wars-rpg-ffg.fandom.com/wiki/Cloaking_Coat>
 

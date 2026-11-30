@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Photos/DLH Funday 2024.md
+permalink: /Photos/DLH Funday 2024
 title: DLH Funday 2024
 created: 2026-03-10 21:36:37
 modified: 2026-07-12 00:49:36
@@ -11,6 +11,7 @@ tags:
   - gigs
 filmstrip: true
 ---
+
 
 # DLH Funday 2024
 
@@ -78,5 +79,4 @@ filmstrip: true
 
 - [[Photos/DLH Funday 2022]]
 - [[Photos/DLH Funday 2023]]
-
 <!-- rhizome:end -->

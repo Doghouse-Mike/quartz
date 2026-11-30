@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Shopping List.md
+permalink: /RPGs/SWRPG/Starting out green/Shopping List
 title: Shoppings List
 created: 2026-02-10T21:13:42
 modified: 2026-07-21T23:45:07
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Shoppings List
 
@@ -63,14 +64,14 @@ Is there enough stuff laying around the base to jury rig a [power fence](https:/
 
 ## Potentially Better for Ed:
 
-[S-1 Vamblade](https://star-wars-rpg-ffg.fandom.com/wiki/S-1_Vamblade) (500 Cr each) Or [Kyuzo Petars](https://star-wars-rpg-ffg.fandom.com/wiki/Kyuzo_Petars) (discounted now) look decent, a bit too "combative" For KD though mayhap. [[RPGs/SWRPG/Crisis on Columex/Z-X3ED|Ed]] would dig em (if he was any good at brawling. That defensive bonus would be good to replace the sword breaker tho, ditch melee in favour of it). Vamblades may win as easier to build in, and the have a HP for bonus goodies.
+[S-1 Vamblade](https://star-wars-rpg-ffg.fandom.com/wiki/S-1_Vamblade) (500 Cr each) Or [Kyuzo Petars](https://star-wars-rpg-ffg.fandom.com/wiki/Kyuzo_Petars) (discounted now) look decent, a bit too "combative" For KD though mayhap. [[RPGs/SWRPG/Crisis on Columex/Z-X3ED\|Ed]] would dig em (if he was any good at brawling. That defensive bonus would be good to replace the sword breaker tho, ditch melee in favour of it). Vamblades may win as easier to build in, and the have a HP for bonus goodies.
 
 [OK-98 blaster carbine](https://starwars.fandom.com/wiki/OK-98_blaster_carbine) Or similar, but fitted with the [pistol grip](https://star-wars-rpg-ffg.fandom.com/wiki/Pistol_Grip)mod (turns it into ranged (light) for 400 Cr)
 
 Other options for pistol grip mod:
 
 - [Galaar 15](https://star-wars-rpg-ffg.fandom.com/wiki/GALAAR-15_Blaster_Carbine)
-- [A280-CFE Convertible Heavy Blaster Pistol](https://star-wars-rpg-ffg.fandom.com/wiki/A280-CFE_Convertible_Heavy_Blaster_Pistol) could _always_ be in rifle mode
+- [A280-CFE Convertible Heavy Blaster Pistol](https://star-wars-rpg-ffg.fandom.com/wiki/A280-CFE_Convertible_Heavy_Blaster_Pistol) could *always* be in rifle mode
 - [FWG flechette carbine](https://star-wars-rpg-ffg.fandom.com/wiki/FWG-7_Flechette_Smart_Carbine)
 - [MODEL 38 SHARPSHOOTER'S RIFLE](https://star-wars-rpg-ffg.fandom.com/wiki/Model_38_Sharpshooter%27s_Rifle) for slugthrower fun
 - [Boomstick1](https://star-wars-rpg-ffg.fandom.com/wiki/AA8_8-Gauge_Scatter_Gun)

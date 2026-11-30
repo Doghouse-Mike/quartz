@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/SWRPG Starter Ship Decision.md
+permalink: /RPGs/SWRPG/Crisis on Columex/SWRPG Starter Ship Decision
 title: SWRPG Starter Ship Decision
 created: 2026-06-26T00:45:43
 modified: 2026-07-21T23:40:47
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # SWRPG Starter Ship Decision
 
@@ -117,7 +118,7 @@ Smallest ship on the list, faster, more manoeuvrable, much harder to detect, and
 
 **Passenger Capacity:** 6
 
-Bigger, less zippy, slightly tougher version of the HWK with a smidge more room for storage/passengers. Also pretty.
+ Bigger, less zippy, slightly tougher version of the HWK with a smidge more room for storage/passengers. Also pretty.
 
 ## Kazellis
 

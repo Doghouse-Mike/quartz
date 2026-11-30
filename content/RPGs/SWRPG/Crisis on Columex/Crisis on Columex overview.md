@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex overview.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex overview
 title: Crisis on Columex Overview
 created: 2026-04-14T07:20:15
 modified: 2026-07-21T23:42:21
@@ -11,9 +11,10 @@ Tags:
   - StarWars
 ---
 
+
 # Crisis on Columex Overview
 
-[Link to Original Document](craftdocs://open?blockId=5A2FA5C2-63D4-4C00-B579-F9AC59273764\&spaceId=a5e056c3-c2f3-390c-fd15-bc927715145c)
+[Link to Original Document](craftdocs://open?blockId=5A2FA5C2-63D4-4C00-B579-F9AC59273764&spaceId=a5e056c3-c2f3-390c-fd15-bc927715145c)
 
 We used craft for easy collab/sharing, this is but a tribute.
 
@@ -22,20 +23,16 @@ We used craft for easy collab/sharing, this is but a tribute.
 # The Story So Far
 
 > ### 2 Days After Battle of Yavin.
->
 > #### It is a dark time for the civilians of the galaxy.
->
 > #### Following the destruction of the peaceful world of Alderaan and one of the Empire's special projects "Stardust" (referred to by rebellion propaganda as the "Death Star") the Empire seeks to restore order and find answers.
->
 > #### Security has tightened, raids by the ISB have become more frequent, and those voicing discontent are disappearing in the night.
->
 > #### On Brentaal IV, a commerce hub situated at the intersection of the Hydian Way and Perlemian Trade Route, the cantinas are bustling with people from all walks of life seeking work in all corners of the galaxy, trying to escape the oppression of Imperial bureaucracy.
 
 ## Session 1
 
 Snowy patched [Nira](https://28mm.coffee/SWRPG/Nira-Keth) up after a blowy up thing gone wrong? Not entirely sure on their backstory tbh.
 
-[Ed](https://28mm.coffee/SWRPG/Z-X3ED)'s been Cantina security/general dogsbody at the Bent Lekku since being marooned on Brentaal after his former crew staged a [bloody mutiny](https://28mm.coffee/SWRPG/Z-X3ED#:~:text=Z%2DX3ED%20\(or%20%E2%80%9CEd%E2%80%9D\)%20was%20marooned%20on%20Brentaal%20after%20his%20former%20crew%20staged%20a%20bloody%20mutiny%2C%20murdering%20Captain%20Planck%20in%20a%20plan%20to%20leave%20their%20affiliation%20with%20Car%E2%80%99das%20behind%2C%20and%20join%20up%20with%20the%20Zaan%20Consortium.%20About%202%20meters%20tall%2C%20humanoid.).
+[Ed](https://28mm.coffee/SWRPG/Z-X3ED)'s been Cantina security/general dogsbody at the Bent Lekku since being marooned on Brentaal after his former crew staged a [bloody mutiny](https://28mm.coffee/SWRPG/Z-X3ED#:~:text=Z%2DX3ED%20(or%20%E2%80%9CEd%E2%80%9D)%20was%20marooned%20on%20Brentaal%20after%20his%20former%20crew%20staged%20a%20bloody%20mutiny%2C%20murdering%20Captain%20Planck%20in%20a%20plan%20to%20leave%20their%20affiliation%20with%20Car%E2%80%99das%20behind%2C%20and%20join%20up%20with%20the%20Zaan%20Consortium.%20About%202%20meters%20tall%2C%20humanoid.).
 
 ![image.png](https://resv2.craft.do/user/full/a5e056c3-c2f3-390c-fd15-bc927715145c/doc/8A65A642-C51C-44D3-8AFD-9A36EEFC0752/D39F2738-9920-4FB9-A6AE-A4A4107467E7_2/pGn2NzvxRVTpSYrhMbg6ntHPIaXy6P7oD88Ml8kx1Ksz/image.png)
 
@@ -43,7 +40,7 @@ My memory is hazy. There was a gig, Routh was there to report on it, something w
 
 ---
 
-> Matt - One of the bands transmitted a data burst using audio and light whilst playing their set to keep it discrete. DEBO and Ed both absorbed this information.
+> Matt - One of the bands transmitted a data burst using audio and light whilst playing their set to keep it discrete. DEBO and Ed both absorbed this information.  
 
 ---
 
@@ -97,7 +94,7 @@ We stumbled upon the control rod for the ships' compliment of six astromechs. Li
 
 Need to find out where we are (are escape pods an option?). Astrogation check? Is there anywhere to even escape to, or is this a deep space situation?
 
-Talk to Routh, see what's going on, if she knows _why._
+Talk to Routh, see what's going on, if she knows *why.*
 
 ---
 
@@ -105,7 +102,7 @@ Talk to Routh, see what's going on, if she knows _why._
 
 ---
 
-Got a cutter, can theoretically go _through_ walls rather than having to stick to doors and corridors. Ed in vacuum?
+Got a cutter, can theoretically go *through* walls rather than having to stick to doors and corridors. Ed in vacuum?
 
 ## Session 4
 
@@ -113,7 +110,7 @@ Routh wants us to upload Deebo's recordings to the comms relay at the front and 
 
 Did it turn out the ship getting targeted was our fault? For the Pink Droid incident?
 
-Could go _around_ the ship EVA to dodge the stormies. We space the guns picked up on Brentaal to minimise evidence.
+Could go *around* the ship EVA to dodge the stormies. We space the guns picked up on Brentaal to minimise evidence.
 
 Use the droid buddies to steer the ship to keep us on the blindside of the incoming ships, or provide other disruption?
 
@@ -171,11 +168,11 @@ Triumphant jump to hyperspace headed towards blah blah then thingy
 
 Vlodimir Garin is the fence for the cargo on the timer
 
-Ed and Nira know _of_ him
+Ed and Nira know *of* him
 
 Ed recalls Alexi Garin as former head of Black Sun. Vlodimir is his first born son.
 
-Nira kinda knows the same but has heard his son's not part of Black Sun, but _is_ head of the "Garin Raiders", offshoot group. They have a strong dislike for the Empire
+Nira kinda knows the same but has heard his son's not part of Black Sun, but *is* head of the "Garin Raiders", offshoot group. They have a strong dislike for the Empire
 
 Snowy has heard of Anasasia Garin but that could be a coincidink, we're not certain.
 
@@ -223,7 +220,7 @@ To the petting zoo!
 
 There are banthas to be ridden (by the kids), porgs for the obstacle course, young [nexu](https://starwars.fandom.com/wiki/Nexu/Legends) for danger/petting
 
-![IMG\_1865.png](https://resv2.craft.do/user/full/a5e056c3-c2f3-390c-fd15-bc927715145c/doc/8A65A642-C51C-44D3-8AFD-9A36EEFC0752/6A8AA49D-CDC6-4E93-BA78-E6118B0CFE71_2/i4yxIuMkhKNJ2XJMATkxWo7eqwOs80hLqnqFyOxwvo4z/IMG_1865.png)
+![IMG_1865.png](https://resv2.craft.do/user/full/a5e056c3-c2f3-390c-fd15-bc927715145c/doc/8A65A642-C51C-44D3-8AFD-9A36EEFC0752/6A8AA49D-CDC6-4E93-BA78-E6118B0CFE71_2/i4yxIuMkhKNJ2XJMATkxWo7eqwOs80hLqnqFyOxwvo4z/IMG_1865.png)
 
 ## Session 9
 
@@ -239,9 +236,9 @@ Bantha (for rides)
 
 Nexu lad (still cute)
 
-Animal thing was accomplished without any major upsets. No one gets eaten.
+Animal thing was accomplished without any major upsets. No one gets eaten.  
 
-Trapeze n shit was an actual triumph though. Came away with 6k cr _and_ we're allowed to leave with our lives.
+Trapeze n shit was an actual triumph though. Came away with 6k cr *and* we're allowed to leave with our lives.
 
 ## Session 10
 
@@ -269,7 +266,7 @@ Mouth is coming with on this one, but playing it incognito. He seems a bit paran
 
 Deebo's got a map of where it thinks we need to go.
 
-In the spaceport proper, pick up more news about cordon around Sector 4. Surprising no one at all, Deebo's red dot is in Sector 4. Supplies are still going in, but heavily restricted. News didn't say _why_ it was cordoned off though.
+In the spaceport proper, pick up more news about cordon around Sector 4. Surprising no one at all, Deebo's red dot is in Sector 4. Supplies are still going in, but heavily restricted. News didn't say *why* it was cordoned off though.
 
 The meatbags ruined Ed charming the barman. Did spot another Miralan though, getting a bit of traffic/selling/buying in the bar. An individual in demand. They're being eyeballed by some stormies though.
 
@@ -293,7 +290,7 @@ Scene swipe to us in the sewer. Mouth's nice n sealed in. His constant whistling
 
 Once we're out, we'll have to dodge patrols and/or bluff our way past the droids to get access to the tradesmen's entrance.
 
-At the _inner_ cordon now
+At the *inner* cordon now
 
 Snowy convinced the droids guarding the cordon that we're here to perform a QA on the medical containment. They provided us with a better map.
 
@@ -362,7 +359,7 @@ Snowy tells em we're after samples
 
 Reminder Mouth is with us as extra muscle
 
-Locals say the virus is affecting people at night. Sounds like a double tap situation.
+Locals say the virus is affecting people at night. Sounds like a double tap situation.  
 
 Watch out for Nero near the hotel, his gang are thievy.
 
@@ -418,7 +415,7 @@ Get the map out, she marks it out on the datapad. Not sure of exact location, bu
 
 Head there, see who's in the lab, if they have any info, or scour their systems etc for data/samples.
 
-Oh yea, bang Deebo out, let her have a look. Nira is anxious of nosy people. But we _were_ told to bring it here.
+Oh yea, bang Deebo out, let her have a look. Nira is anxious of nosy people. But we *were* told to bring it here.
 
 Some back n forth, most suspicious.
 
@@ -432,7 +429,7 @@ She's on the mend after the ship debacle, but still unconscious.
 
 Deebo's message contained info about fuel for the deathstar's weapon. Had a renewable energy source that was mothballed by the empire. These are the plans/method of producing that. The alliance plans to use it to help, provide power across the galaxy for deprived places/break the monopoly/make the empire look bad etc.
 
-Reminder that Ed _also_ has these plans encoded in his brain box.
+Reminder that Ed *also* has these plans encoded in his brain box.
 
 Overnighting in the hospital for safety.
 
@@ -454,7 +451,7 @@ Back in the saddle!
 
 Recap from [[RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20251119]]
 
-Virus, blah blah, _always_ fatal. But appears to be engineered.
+Virus, blah blah, *always* fatal. But appears to be engineered.
 
 "Nero" and his crew poaching the (limited) supplies n stuff that do come through.
 
@@ -478,19 +475,19 @@ Doc directs us to the canteen for refreshments. Top up on caff, prep for the exp
 
 Three guys, one in a forklift (or sporklift), two assisting. Not in imperial uniforms, but are all rocking the same blasters (of imperial origin).
 
-\~~"Just taking my dog for a walk" says Ed.~~
+~~"Just taking my dog for a walk" says Ed.~~
 
 Tell em we're out after medical supplies, they offer to show us their wares. Disclose that anything that comes in/out goes through them.
 
 We decide to pass on through. They ain't having it though, have to pay the toll. Snowy tries telling them about our actual mission. They ask if we're from the hospital. So nooow we're off to see their boss instead. Turns out there was a bunch more of them in the warehouse behind, so might be good that we didn't start blasting. There's almost a fight over who gets to say "I have a bad feeling about this".
 
-To the hotel! It would have once been lavish, but time has taken its toll. Too many fluids spilled and grime accumulated.
+To the hotel! It would have once been lavish, but time has taken its toll. Too many fluids spilled and grime accumulated.  
 
 There's a bar.
 
 Tools/weapons/supplies etc laying around. Snowy trips over a crate, Nira stubs a toe, gets pointed and laughed at.
 
-Ed clocks some _clearly_ Imperial/military crates.
+Ed clocks some *clearly* Imperial/military crates.
 
 We're waiting.
 
@@ -506,7 +503,7 @@ Off we head. Walkin casual. Duck into a nearby building to check we're not carry
 
 Carry on our merry way towards the lab.
 
-Looks like we found ground zero! Is a warehouse. No people about, and nothing particularly outstanding, ~20 meters high. Kinda like an ikea from the outside, without the colour. Beige, with some windows higher up, otherwise kinda boring. Like those "definitely not an FBI van" jokes.
+Looks like we found ground zero! Is a warehouse. No people about, and nothing particularly outstanding, \~20 meters high. Kinda like an ikea from the outside, without the colour. Beige, with some windows higher up, otherwise kinda boring. Like those "definitely not an FBI van" jokes.
 
 Clock the office/visitors entrance, and the loading bays. Nira spots an entrance to the cellar tucked in a blind spot behind the building. Looks more high tech than the surroundings.
 

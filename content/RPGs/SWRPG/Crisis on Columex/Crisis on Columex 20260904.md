@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260904.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20260904
 created: 2026-09-04T13:54:19
 modified: 2026-11-27T19:39:25
 published: 2026-11-27T19:39:27.696Z
@@ -9,11 +9,12 @@ tags:
   - rpg
 ---
 
+
 # Crisis on Columex 20260904
 
 ## [[Crisis on Columex 20260814|Previously, on....]]
 
-Looted some corpses, we had _a lot_ to carry. And some new toys.
+Looted some corpses, we had *a lot* to carry. And some new toys.
 
 Nuked the lab, their backups (apart from a couple we were carrying), and any means of producing more of the virus.
 
@@ -21,7 +22,7 @@ There were some fights with turrets, and a sneaky deathtrooper.
 
 We hadn't taken any samples of the virus, but did have the vaccine, and the method to produce more, if not the means (hello hospital peeps).
 
-Mouth got blown up pretty good. He was walking wounded, but _walking_. Turned out he was a clone trooper too. The surviving staff from the lab (Dr Guy and whatsherface), and the big droid were coming with.
+Mouth got blown up pretty good. He was walking wounded, but *walking*. Turned out he was a clone trooper too. The surviving staff from the lab (Dr Guy and whatsherface), and the big droid were coming with.
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/RPGs/SWRPG/Crisis%20on%20Columex/Crisis%20on%20Columex%2020260904/20260904T204319122Z.png)
 
@@ -79,11 +80,11 @@ Dr Jackie, (shalom) started asking how it was going, then saw the state Mouth wa
 
 Moving back to her office, Snowy explained our adventure, going into a lot of detail about the lab, utterly burying the lede on the fact that **WE HAD A VACCINE**. Ed flashed his coat open, showing racks of vaccine vials. Jackie lost her absolute mind. Conveyed the details of how it worked, testing done so far, etc.
 
-Working backwards, Snowy had skipped right over our encounter with Neero on the way _to_ the lab.
+Working backwards, Snowy had skipped right over our encounter with Neero on the way *to* the lab.
 
 Explained the encounter with him and his goons, and their plan to use us to infiltrate the hospital, disable their defences, and attack.
 
-Jackie was _pissed_ that the attack was coming tonight. Neero had been a patsy for the empire all along, and trying to limit the effectiveness of the hospital. Referred to him as a "Son of a Hutt", which puzzled Ed, as he'd classified Neero as a Rodian. Decided to run a thorough diagnostic at the next opportunity, or chalk it up to "you all look the same to me".
+Jackie was *pissed* that the attack was coming tonight. Neero had been a patsy for the empire all along, and trying to limit the effectiveness of the hospital. Referred to him as a "Son of a Hutt", which puzzled Ed, as he'd classified Neero as a Rodian. Decided to run a thorough diagnostic at the next opportunity, or chalk it up to "you all look the same to me".
 
 There was a bit of a panic going on. The hospital had limited defenses, and (healthy) people to man them, there was no way to move this many people in time, especially as night was approaching.
 
@@ -103,13 +104,13 @@ Blinds = better defence for the people inside, and makes them harder to spot. Ea
 
 Better roll = better results for the upcoming fight.
 
-Could probably _just about_ get around to doing all of the things, but it would be tight.
+Could probably *just about* get around to doing all of the things, but it would be tight.
 
 > Blinds - 2P Survival
-> Heal - Medicine 2P / 3P / 4P
-> War Planning - Knowledge Warfare - 3P
-> Rally Troops - Leadership 2P 2SB
-> Traps - Mechanics / Skullduggery
+Heal - Medicine 2P / 3P / 4P
+War Planning - Knowledge Warfare - 3P
+Rally Troops - Leadership 2P 2SB
+Traps - Mechanics / Skullduggery
 
 #### Some Other Ideas
 
@@ -136,14 +137,14 @@ Deebo for recon (he provided the aerial pics we have of the hospital)
 Deebo can fly!!
 
 > Do some cross wires to get across buildings
-> use deebo to see what's happening
-> drive a crane and drop stuff on people
-> make tear gas.. and lob it with a trebuchet
-> build a trebuchet
-> send deebo out to make noise to attract zombies...
-> put trip wires across roads
-> remote activated grenades?
-> send ed out to gather zombies..
+use deebo to see what's happening
+drive a crane and drop stuff on people
+make tear gas.. and lob it with a trebuchet
+build a trebuchet
+send deebo out to make noise to attract zombies...
+put trip wires across roads
+remote activated grenades?
+send ed out to gather zombies..
 
 Have a think about what else could be around, don't get sucked into sticking to what's on the map.
 

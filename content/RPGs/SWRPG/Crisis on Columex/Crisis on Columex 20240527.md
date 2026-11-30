@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20240527.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20240527
 title: SWRPG Session 11
 created: 2024-05-27T00:00:00
 modified: 2026-07-21T23:42:42
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # SWRPG Session 11
 
@@ -25,7 +26,7 @@ Deebo had a map of where he thought we needed to go.
 
 The spaceport had news about a cordon around sector 4. Surprising no one, Deebo's red dot was in sector 4
 
-News screens were on in the spaceport, a cordon around sector 4, supplies going in, but still restricted. The news didn't say _why_ it was cordoned off though
+News screens were on in the spaceport, a cordon around sector 4, supplies going in, but still restricted. The news didn't say *why* it was cordoned off though
 
 meatbags ruined me charming the barman. Did spot another Miralan though, getting a bit of traffic/selling/buying in the bar. An individual in demand. He was being eyeballed by some stormies though.
 
@@ -45,13 +46,11 @@ Into Jax' speeder! There was some cargo to run too, food/rations to bring in. Th
 
 Into the tunnels, not a lot of light
 
-Scene swipe to us in the sewer. Mouth was nice n sealed in. His constant whistling was annoying. The sewer stank. Backacks on. There were some stairs that'd pop us out within the cordon.
+ Scene swipe to us in the sewer. Mouth was nice n sealed in. His constant whistling was annoying. The sewer stank. Backacks on. There were some stairs that'd pop us out within the cordon.
 
 Once we're out either dodge patrols and/or speak to droids to get in the tradesmen's entrance.
 
-```
-At the *inner* cordon now
-```
+	At the *inner* cordon now
 
 Snowy convinced the droids watching the cordon that we were here to perform a QA on the medical containment.
 

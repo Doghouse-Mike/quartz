@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Photos/DLH Funday 2022.md
+permalink: /Photos/DLH Funday 2022
 title: DLH Funday 2022
 created: 2026-03-10 21:35:52
 modified: 2026-07-12 00:49:36
@@ -11,6 +11,7 @@ tags:
   - skating
 filmstrip: true
 ---
+
 
 # DLH Funday 2022
 
@@ -140,5 +141,4 @@ filmstrip: true
 
 - [[Photos/DLH Funday 2023]]
 - [[Photos/DLH Funday 2024]]
-
 <!-- rhizome:end -->

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Unionising summary.md
+permalink: /Unionising summary
 title: "Unionising Our Workplace: Key Points"
 created: 2026-01-16T16:08:58
 modified: 2026-07-21T23:31:20
@@ -10,11 +10,12 @@ tags:
   - dayjob
 ---
 
+
 # Unionising Our Workplace: Key Points
 
-## The Union Can Still Provide Individual Support to Members _even before_ Formal Recognition is Achieved.
+## The Union Can Still Provide Individual Support to Members *even before* Formal Recognition is Achieved.
 
-- This bit is _important_
+- This bit is *important*
 
 ## Why Consider a Union?
 
@@ -27,18 +28,18 @@ tags:
 
 1. **Join individually and quietly**
    - Each person joins their preferred union independently
-     - see [[Unionising summary#Next Steps]] below, step zero will be to pick a union.
+	   - see [[Unionising summary#Next Steps]] below, step zero will be to pick a union.
    - Keep membership private initially
    - We can all join even if working remotely from outside the UK
-     - Checked this because we get a bit spread out, and I know other departments have people actually based in other countries, but if they're being paid by a company based in the UK, they're still eligible to join.
+	   - Checked this because we get a bit spread out, and I know other departments have people actually based in other countries, but if they're being paid by a company based in the UK, they're still eligible to join.
 
 2. **Build membership gradually**
    - Aim for 40-50% of workforce (well beyond the 10% minimum requirement)
-     - That seems a bit mad to me tbh
+	   - That seems a bit mad to me tbh
    - Focus on colleagues across different departments
-     - Gotta get some feelers out
+	   - Gotta get some feelers out
    - Use secure, personal communication channels
-     - pffft
+	   - pffft
 
 3. **Work with union representatives**
    - They'll provide guidance throughout the process
@@ -55,7 +56,7 @@ tags:
    - These reps become the point of contact between members and the union
    - They receive proper training - no prior experience needed
    - Multiple reps can cover different departments
-     - Dunno if we'd super need that tbh
+	   - Dunno if we'd super need that tbh
 
 ## Legal Protections
 
@@ -73,16 +74,15 @@ tags:
 ## Next Steps
 
 - Research union options ([Unite](https://www.unitetheunion.org), [GMB](https://www.gmb.org.uk), [Usdaw](https://www.usdaw.org.uk) all cover our sector)
-  - Usdaw were decent when I worked at Tesco, Unite might be winning in my brainbox though)
+	- Usdaw were decent when I worked at Tesco, Unite might be winning in my brainbox though)
 - Join individually using personal contact details
-  - Does cost :grimacing: £15-£20/month ish
+	- Does cost :grimacing: £15-£20/month ish
 - Start identifying specific workplace concerns we want to address
-  - what's going on with the secrecy around (statutory?) payrises
+	- what's going on with the secrecy around (statutory?) payrises
 
 <!-- rhizome:start -->
 
 ## Related Notes
 
 - [[Unionising summary]]
-
 <!-- rhizome:end -->

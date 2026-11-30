@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Thoughts on How KD Feels About His Fellows.md
+permalink: /RPGs/SWRPG/Starting out green/Thoughts on How KD Feels About His Fellows
 title: Thoughts on How KD Feels About His Fellows
 created: 2025-10-07T00:00:00
 modified: 2026-07-21T23:43:44
@@ -11,6 +11,7 @@ Tags:
   - StarWars
   - characters
 ---
+
 
 # Thoughts on How KD Feels About His Fellows
 
@@ -62,7 +63,7 @@ Not sure if Rimer or Zarlo are the ones most likely to get everyone killed. 78% 
 
 Rimer is more intelligent than he appears, but also seems a bit too reckless to live long. KD will attempt to keep him alive as long as possible. Appreciates his resourcefulness and smarts though. Has delivered some inspiring speeches to the others. May be the team mascot.
 
-Zarlo's "smarts" are of a different sort. More devious, but _probably_ in a good way. Has a better chance of living longer, but probably not long enough to die peacefully in his sleep. Identified Zarlo as the biggest threat (to our opponents) within the group. The others mostly defer to his judgement, but don't seem super pleased about it.
+Zarlo's "smarts" are of a different sort. More devious, but *probably* in a good way. Has a better chance of living longer, but probably not long enough to die peacefully in his sleep. Identified Zarlo as the biggest threat (to our opponents) within the group. The others mostly defer to his judgement, but don't seem super pleased about it.
 
 Willie is more cautious than the others, and has more going on behind the scenes than he lets out, though no idea what that is yet. He'll either want to know what the plan is for any given situation, or be the one with the plan. May have a heart condition, or be a little too into droids. Noted to let him down gently should he ever try to make his feelings known.
 
@@ -80,7 +81,7 @@ Also why is everyone obsessed with jackets?
 
 Zarlo trusts KD the most because he's absolutely scary and funny in his eyes. He views Rimer's intelligent/witty side like a past version of himself but honestly, Zarlo believes that rimer could be more than just a smart guy. Zarlo is confused by Willy. He sees the sort of Smuggler Mask that Willy puts on but He doesn't know who Willy is at his core. He just seems like a generic good person with no flaws.
 
-\<OOC:None of this about player roleplay ability, more of the story at this point, hasn't given us more opportunities to show our character off. Zarlo determines who someone is by this quote: When the chips are down, people show you who and what they care about.>
+<OOC:None of this about player roleplay ability, more of the story at this point, hasn't given us more opportunities to show our character off. Zarlo determines who someone is by this quote: When the chips are down, people show you who and what they care about.>
 
 ### Rimer
 

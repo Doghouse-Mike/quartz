@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Starting out green/Starting out green 20260109.md
+permalink: /RPGs/SWRPG/Starting out green/Starting out green 20260109
 title: Starting out Green 20260109
 created: 2026-01-09T00:00:00
 modified: 2026-07-21T23:44:05
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # Starting out Green 20260109
 
@@ -61,7 +62,7 @@ Get mods installed.
 
 Willie runs through some weapons maintenance checks.
 
-Review of the flight data shows a few stops, which narrows down our search area a bit. Based on Willie's interpretation anyway. Last scouting mission was ~3 days ago
+Review of the flight data shows a few stops, which narrows down our search area a bit. Based on Willie's interpretation anyway. Last scouting mission was \~3 days ago
 
 Not sure if the scouting mission had found something or not though. Why'd they leave so soon? Because they found something but got distracted by us causing trouble, or because they didn't find anything?
 
@@ -121,7 +122,7 @@ If this thing is a Zakkeg, it's bigger than usual. After the Boma, it hasn't spo
 
 ![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/20260625T235222180Z.png)
 
-The general consensus is that in the ship we _might_ be able to take one out.
+The general consensus is that in the ship we *might* be able to take one out.
 
 Make it to the canyon, no funny business yet. There are some steps carved into the wall.
 
@@ -135,9 +136,9 @@ There's an entrance, some gaps in the wall, full of an inky darkness.
 
 Plan is to sneak around a bit and use the droids to scout things out.
 
-Scout drone tootles over, we're not picking up the darkness, some Sith writing on the columns though. Willie's doing some double takes, he's seeing the darkness when he looks himself, but _not_ when looking through the remotes.
+Scout drone tootles over, we're not picking up the darkness, some Sith writing on the columns though. Willie's doing some double takes, he's seeing the darkness when he looks himself, but *not* when looking through the remotes.
 
-As the droid approaches the entrance, something breaks out of the ground, and static ensues, no more signal from the droid.
+ As the droid approaches the entrance, something breaks out of the ground, and static ensues, no more signal from the droid.
 
 This got a reaction from the wildlife, but they settled down again quick.
 
@@ -157,7 +158,7 @@ Monsters start snapping/banging at the rocks.
 
 Willie drops a nade on em
 
-_Remember eyes and noses._
+*Remember eyes and noses.*
 
 One of em charges at us, Willie gets a shot off and hits it in the leg.
 
@@ -165,7 +166,7 @@ One of em charges at us, Willie gets a shot off and hits it in the leg.
 
 Second one rumbles the rocks we're stood on
 
-Rimer does some decent damage to that one, crits it and sets it on fire. Like a _boss_. Burn means it take the weapon's base damage on its next turn.
+Rimer does some decent damage to that one, crits it and sets it on fire. Like a *boss*. Burn means it take the weapon's base damage on its next turn.
 
 Third one runs at us, Willie takes aim at its eyes, but clocks it in the armoured head, ricochets off with no effect.
 

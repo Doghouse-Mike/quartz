@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /Using dataview.md
+permalink: /Using dataview
 title: Using Dataview
 created: 2026-04-11T10:17:31
 modified: 2026-07-21T23:20:09
@@ -8,6 +8,7 @@ published: 2026-07-21T22:20:09.691Z
 tags:
   - Obsidian
 ---
+
 
 # Using Dataview
 
@@ -25,7 +26,7 @@ Task view would be the one.
 
 Example:
 
-> \*\*\*dataview
+> ***dataview
 > LIST
 > FROM "Name of folder"
 > SORT file.size DESC
@@ -33,22 +34,22 @@ Example:
 
 ## Tables
 
-> \*\*\*dataview
+> ***dataview
 > TABLE author, date, rating
 > FROM
 > SORT date DESC
 
 ## Tasks!
 
-> \*\*\*dataview
+> ***dataview
 > TASK from
 >
-> ---
+> ***
 
-\*\*\* dataview
+*** dataview
 
 TASK from
 
----
+***
 
 Think I've donked that up somewhere along the way. Vid sped over it pretty quick, but I got some articles to read too. More research required, standard.

@@ -1,6 +1,6 @@
 ---
 publish: true
-permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20231109.md
+permalink: /RPGs/SWRPG/Crisis on Columex/Crisis on Columex 20231109
 title: SWRPG Session 6
 created: 2023-11-09T00:00:00
 modified: 2026-07-21T23:43:04
@@ -10,6 +10,7 @@ Tags:
   - rpg
   - StarWars
 ---
+
 
 # SWRPG Session 6
 
