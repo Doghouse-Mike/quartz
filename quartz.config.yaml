@@ -22,9 +22,9 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: VT323
-      body: Geist Mono
-      code: JetBrains Mono
+      header: Tomorrow
+      body: Tomorrow
+      code: Azeret Mono
     colors:
       lightMode:
         light: "#faf8f8"
@@ -48,11 +48,6 @@ configuration:
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
-  fonts:
-    useThemeFonts: false
-    # Fork: Amber Cathode's own text font is VT323; keep body + interface in Geist Mono
-    body: Geist Mono
-    interface: Geist Mono
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
@@ -273,8 +268,8 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: amber-cathode
-      mode: dark
+      theme: Blade Runner
+      mode: both
   - source: github:quartz-community/obsidian-plugin-excalidraw
     enabled: false
     options:
