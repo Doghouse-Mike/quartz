@@ -48,6 +48,7 @@ configuration:
         textHighlight: "#b3aa0288"
   links:
     markdownLinkResolution: shortest
+    openLinksInNewTab: true
 plugins:
   - source: github:quartz-community/created-modified-date
     enabled: true
