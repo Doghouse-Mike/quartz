@@ -3,8 +3,8 @@ publish: true
 permalink: /RPGs/SWRPG/Quotes to use in swrpg
 title: Quotes to Use in Swrpg
 created: 2026-06-21T10:03:31
-modified: 2026-11-29T20:23:54
-published: 2026-11-29T20:23:54.593Z
+modified: 2026-12-18T12:32:33
+published: 2026-12-18T12:32:34.741Z
 tags:
   - rpg
   - quotes
@@ -15,6 +15,7 @@ Tags:
 # Quotes to Use in Swrpg
 
 - Any noun can be made a lot funnier by placing the word "prescription" in front of it.
+- are your braincells playing jump rope with eachother or something?
 - If you don't do what I say, the giant shitstorm that rains turds later will leave a trail of clouds in the sky spelling out your name.
 - You are mortal, you will take what you can, and then fail
 - The stars are better off without us
