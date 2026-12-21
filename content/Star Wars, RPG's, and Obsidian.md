@@ -2,8 +2,8 @@
 publish: true
 permalink: /Star Wars, RPG's, and Obsidian
 created: 2026-12-21T21:18:15
-modified: 2026-12-21T23:47:02
-published: 2026-12-21T23:47:03.016Z
+modified: 2026-12-21T23:52:33
+published: 2026-12-21T23:52:36.018Z
 tags:
   - StarWars
   - rpg
@@ -99,3 +99,11 @@ https://deepwiki.com/search/c0b11e7a-ca7e-4899-a97f-cbcffc0a15af
 https://deepwiki.com/search/3323b8e4-fada-4834-b443-1c6e6bf7a4ec
 
 You can ask them questions and they *seem* to know the answers.
+
+### AI Disclaimer
+
+I don't know how to code my way out of a wet paper bag but I *am* a nerd.
+
+Claude did as he was told, mostly.
+
+![[attachment/pslynmsx2z0f1.png]]
