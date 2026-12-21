@@ -2,8 +2,8 @@
 publish: true
 permalink: /Star Wars, RPG's, and Obsidian
 created: 2026-12-21T21:18:15
-modified: 2026-12-21T23:17:55
-published: 2026-12-21T23:17:56.871Z
+modified: 2026-12-21T23:47:02
+published: 2026-12-21T23:47:03.016Z
 tags:
   - StarWars
   - rpg
@@ -73,7 +73,7 @@ This might be where it got a bit more interesting. An Obsidian plugin in the sty
 
 ### How We Got Here
 
-1. **Download.** [fandom2obsidian](https://github.com/Doghouse-Mike/fandom2obsidian) pulled all of Wookieepedia over several days, slowed by Wookieepedia's rate limits: \~260k articles. Splits Canon from Legends and sorts articles by kind. Ships, vehicles, weapons and equipment get sub-folders in the FFG wiki's style. Infobox fields turn into note properties.
+1. **Download.** [fandom2obsidian](https://github.com/Doghouse-Mike/fandom2obsidian) pulled all of [Wookieepedia](https://starwars.fandom.com/wiki/Main_Page) (and the [SWRPG wiki](https://star-wars-rpg-ffg.fandom.com/wiki/Star_Wars_RPG_%28FFG%29_Wiki)) over several days, slowed by Fandoms rate limits: \~300k articles. Splits Canon from Legends and sorts articles by kind. Ships, vehicles, weapons and equipment get sub-folders in the FFG wiki's style. Infobox fields turn into note properties.
 2. **Tidying.** Articles without infoboxes got sorted into folders based on their categories, reducing the miscellaneous "Other" pile from around 97k notes to 10.7k.
 3. **Cheatsheets.**
    - A local model summarised each planet era by era.
@@ -88,7 +88,7 @@ For your browsing pleasure, three of the above repos have been run through [Quar
 
 [kashyyyk-wiki](https://doghouse-mike.github.io/kashyyyk-wiki/) - the planet cheatsheets and a slice of canon
 
-[swrpg-gm-wiki](https://doghouse-mike.github.io/swrpg-gm-wiki/) - the full GM vault
+[swrpg-gm-wiki](https://doghouse-mike.github.io/swrpg-gm-wiki/) - the full GM vault, combining the two above.
 
 - Quartz couldn't take all one billion notes (about 20 GB against a 1 GB limit) from Wookieepedia, so the GM site carries a slice of things I figured would be handy for GMs. Links to anything outside the slice go directly to Wookieepedia and do not collect $200.
 
@@ -98,4 +98,4 @@ https://deepwiki.com/search/c0b11e7a-ca7e-4899-a97f-cbcffc0a15af
 
 https://deepwiki.com/search/3323b8e4-fada-4834-b443-1c6e6bf7a4ec
 
-You can ask them questions and they seem to know the answers.
+You can ask them questions and they *seem* to know the answers.
