@@ -2,8 +2,8 @@
 publish: true
 permalink: /Star Wars, RPG's, and Obsidian
 created: 2026-12-21T21:18:15
-modified: 2026-12-22T00:27:28
-published: 2026-12-22T00:27:29.482Z
+modified: 2026-12-22T00:28:11
+published: 2026-12-22T00:28:13.897Z
 tags:
   - StarWars
   - rpg
@@ -106,4 +106,4 @@ I don't know how to code my way out of a wet paper bag but I *am* a nerd.
 
 Claude did as he was told, mostly.
 
-![[attachment/pslynmsx2z0f1.png]]
+![](https://raw.githubusercontent.com/Doghouse-Mike/quartzpics/main/assets/Star%20Wars%2C%20RPG's%2C%20and%20Obsidian/20261222T002759653Z.png)
