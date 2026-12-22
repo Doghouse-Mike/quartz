@@ -2,8 +2,8 @@
 publish: true
 permalink: /Star Wars, RPG's, and Obsidian
 created: 2026-12-21T21:18:15
-modified: 2026-12-21T23:52:33
-published: 2026-12-21T23:52:36.018Z
+modified: 2026-12-22T00:27:28
+published: 2026-12-22T00:27:29.482Z
 tags:
   - StarWars
   - rpg
@@ -15,7 +15,7 @@ tags:
 
 Some stuff I have been working on behind the scenes that quickly snowballed into a pretty decent project, even if I do say so myself.
 
-### Obsidian Vaults
+### [Obsidian](https://obsidian.md/) Vaults
 
 GitHub repos, all public. Give one a download and have a play locally.
 
