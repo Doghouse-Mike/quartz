@@ -2,8 +2,8 @@
 publish: true
 permalink: /Star Wars, RPG's, and Obsidian
 created: 2026-12-21T21:18:15
-modified: 2026-12-22T00:28:11
-published: 2026-12-22T00:28:13.897Z
+modified: 2026-12-24T21:53:34
+published: 2026-12-24T21:53:36.023Z
 tags:
   - StarWars
   - rpg
@@ -27,6 +27,8 @@ GitHub repos, all public. Give one a download and have a play locally.
 | [SWRPG-GM-Vault](https://github.com/Doghouse-Mike/SWRPG-GM-Vault)                     | The SWRPG wiki combined with the cheatsheets and Canon planet and species articles from the Kashyyyk vault. | 15k notes, 107 MB            |
 | [SWRPG-Obsidian-Vault](https://github.com/Doghouse-Mike/SWRPG-Obsidian-Vault)         | The FFG RPG wiki, a mirror of the fandom site.                                                              | 3.6k notes                   |
 | [swrpgchargen-vault](https://github.com/Doghouse-Mike/swrpgchargen-vault)             | The GM vault above, **plus** the character builder plugin, its data and some test characters                | \~15k notes                   |
+|                                                                                       |                                                                                                             |                              |
+| [Luck of the Droid](https://github.com/Doghouse-Mike/luck-of-the-droid)               | Only the plugin.                                                                                            |                              |
 
 ### Luck of the Droid
 
@@ -36,7 +38,7 @@ This might be where it got a bit more interesting. An Obsidian plugin in the sty
   - XP spends following the talent tree connections.
   - Force powers and signature abilities, with their trees.
   - Gear, with attachments, mods, hard points and talent tweaks such as Jury Rigged.
-  - The output is a Markdown sheet linking every rule to its wiki note. Hand edits are detected, and it offers to save a "rev b" copy if the original sheet has any changes.
+  - The output is a Markdown sheet linking every rule to its wiki note (internally if you've downloaded the wiki, externally in any other vault). Hand edits are detected, and it offers to save a "rev b" copy if the original sheet has any changes.
   - A portrait at the top of the sheet: a preexisting vault image, a file picked from disk or a URL. Doubles as the note's `portrait` property.
   - **Upgrades:** XP-bought packages such as droid hardware or cybernetics, granting characteristics, skill ranks and talents. Talents gained outside the trees can be added too.
   - **Memory Cores and Motivators:** as a droid-exclusive option, with a reminder to get the GM's approval. It offers all 33 of the book's options as upgrades. I dig it, opinions differ.
